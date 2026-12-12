@@ -1,0 +1,23 @@
+/* Garde le site sur le téléphone pour l'utiliser sans connexion.
+   Changez VERSION à chaque mise à jour : les téléphones prendront la nouvelle version.
+   Les PDF des lois ne sont pas gardés d'avance (trop lourds) : ils s'ouvrent quand on est connecté. */
+var VERSION = "beyrey-v2";
+var FICHIERS = [
+  "./", "index.html", "style.css", "manifest.webmanifest",
+  "parties/noyau.js", "parties/decoupage.js", "parties/population.js", "parties/codes-postaux.js",
+  "data/decoupage-mali-2023.js", "data/population-mali.js", "data/codes-postaux-mali.js", "data/liens.js",
+  "fonts/atkinson-hyperlegible-latin-400-normal.woff2", "fonts/atkinson-hyperlegible-latin-700-normal.woff2",
+  "icons/icon-192.png", "icons/icon-512.png"
+];
+self.addEventListener("install", function (e) {
+  e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FICHIERS); }).then(function () { return self.skipWaiting(); }));
+});
+self.addEventListener("activate", function (e) {
+  e.waitUntil(caches.keys().then(function (ks) {
+    return Promise.all(ks.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+  }).then(function () { return self.clients.claim(); }));
+});
+self.addEventListener("fetch", function (e) {
+  if (e.request.method !== "GET") return;
+  e.respondWith(caches.match(e.request).then(function (r) { return r || fetch(e.request); }));
+});

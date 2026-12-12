@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyrey - le Mali en données</title>
+<meta name="description" content="Beyrey (« connaissance, savoir » en songhay) : des données publiques sur le Mali, chacune avec sa source. Code administratif, population et code postal de chaque localité. Fonctionne sans connexion.">
+<meta name="theme-color" content="#33291F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="accueil">
+<header class="bandeau">
+  <a class="marque" href="#/">Beyrey <span>le Mali en données</span></a>
+  <div class="recherche-zone">
+    <label for="q" class="cache">Rechercher</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"
+           placeholder="Village, commune, cercle ou code" aria-describedby="q-aide">
+    <p id="q-aide" class="aide-recherche">Accents et apostrophes ne comptent pas : « ngaba » trouve « N'GABA ».</p>
+  </div>
+  <nav class="menu-parties" aria-label="Parties du site">
+    <a href="#/d/">Découpage 2023</a>
+    <a href="#/p/">Population</a>
+    <a href="#/cp/">Codes postaux</a>
+    <a href="#/source">Sources</a>
+    <a href="#/telecharger">Télécharger</a>
+  </nav>
+</header>
+<p class="bandeau-partie" id="bandeau-partie" hidden></p>
+
+<main id="vue" tabindex="-1">
+  <p>Chargement des données…</p>
+</main>
+
+<footer class="pied">
+  <p>Réalisé par Mahamadou Issiaka MAIGA (MAIGUS) - <a class="ayneha" href="https://ayneha.org">ayneha.org</a></p>
+  <p id="etat-hors-ligne"></p>
+</footer>
+
+<!-- Données de chaque partie -->
+<script src="data/decoupage-mali-2023.js"></script>
+<script src="data/population-mali.js"></script>
+<script src="data/codes-postaux-mali.js"></script>
+<script src="data/liens.js"></script>
+<!-- Le noyau, puis une ligne par partie : pour ajouter une partie, ajouter ses deux lignes ici -->
+<script src="parties/noyau.js"></script>
+<script src="parties/decoupage.js"></script>
+<script src="parties/population.js"></script>
+<script src="parties/codes-postaux.js"></script>
+<script>Site.demarrer();</script>
+</body>
+</html>
