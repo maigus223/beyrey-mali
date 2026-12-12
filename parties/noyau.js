@@ -54,6 +54,16 @@
     return '<button class="copier" type="button" data-code="' + code + '" data-quoi="' + quoi + '">Copier le ' + quoi + ' ' + code + '</button>' +
       '<p class="aide" id="copie-etat" role="status"></p>';
   };
+  // Copie un texte ; marche aussi quand le fichier est ouvert par double-clic
+  Site.copierTexte = function (texte, reussi, rate) {
+    var t = document.createElement("textarea"); t.value = texte; t.setAttribute("readonly", "");
+    t.style.position = "fixed"; t.style.opacity = "0"; document.body.appendChild(t); t.select();
+    var ok = false; try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(t);
+    if (ok) reussi();
+    else if (navigator.clipboard) navigator.clipboard.writeText(texte).then(reussi, rate);
+    else rate();
+  };
   function activerCopie() {
     var bouton = vue.querySelector(".copier");
     if (!bouton) return;

@@ -1,0 +1,13 @@
+numero,service,pour quoi,type
+122,Protection civile,"Accidents, incendies, inondations, secours à personne, catastrophes et interventions d'urgence.",numéro court
+101,Police nationale,"Agression, vol, menace, trouble à l'ordre public ou situation nécessitant l'intervention de la Police.",numéro court
+111,Gendarmerie nationale,"Situations de sécurité relevant de la Gendarmerie, notamment en zone périurbaine ou rurale.",numéro court
+144,Gestion des crises,Situation de crise majeure nécessitant une coordination rapide des interventions.,numéro court
+145,Garde nationale,Situations relevant de la sécurité publique et de l'assistance aux populations.,numéro court
+36061,Numéro vert Santé,"Informations, orientation sanitaire, alertes, conseils de prévention et services relevant du Ministère de la Santé et du Développement Social.",numéro court
+80 00 12 01,Protection civile,,autre contact utile
+20 22 80 81,Protection civile,,autre contact utile
+80 00 11 15,Police secours,,autre contact utile
+20 23 95 11,Police secours,,autre contact utile
+80 00 11 25,Police nationale,,autre contact utile
+80 00 11 14,Gendarmerie,,autre contact utile
