@@ -46,7 +46,7 @@
         '<span class="titre">' + esc(nomRegion(c)) + '</span><span class="bas"><span class="compte">' +
         (n ? pluriel(n, "établissement", "établissements") : "aucun dans la liste") + '</span></span>' + (n ? '</a>' : '</span>') + '</li>';
     });
-    h += '</ul>';
+    h += '</ul><p class="aide">En cours d\'achèvement, selon le Ministère : ' + esc(D.noms_officiels.en_cours) + '.</p>';
     Site.montrer(P, h, null);
   }
 
@@ -60,6 +60,8 @@
     TYPES.forEach(function (t) {
       var l = liste.filter(function (e) { return e.type === t[0]; });
       if (!l.length) return;
+      // les pharmacies sont nombreuses : rangées par ordre alphabétique
+      if (t[0] === "pharmacie") l = l.slice().sort(function (a, b) { return a.nom.localeCompare(b.nom, "fr", { sensitivity: "base" }); });
       h += '<h2 class="groupe">' + t[2] + ' (' + l.length + ')</h2><ul class="liste-sante">';
       l.forEach(function (e) {
         h += '<li><a href="#/s/e/' + e.id + '">' + esc(e.nom) + '</a>' + (/^[A-Z]{2,}$/.test(e.nom) && e.description ? ' <span class="long">' + esc(e.description) + '</span>' : '') + (e.urgence ? ' <span class="urg">urgences</span>' : '') + '</li>';
@@ -80,7 +82,7 @@
       '<dt>Région</dt><dd>' + lien(lienRegionDecoupage(e.region), esc(nomRegion(e.region))) + '</dd>' +
       (e.lieu ? '<dt>Adresse</dt><dd>' + esc(e.lieu) + '</dd>' : '') +
       '<dt>Téléphone</dt><dd>' + telephone(e.telephone) + '</dd>' +
-      (e.horaires ? '<dt>Horaires</dt><dd>' + esc(e.horaires) + '</dd>' : '') +
+      (e.horaires ? '<dt>Horaires</dt><dd>' + esc(e.horaires) + (e.note ? ' <span class="note-petite">(' + esc(e.note) + ')</span>' : '') + '</dd>' : '') +
       '<dt>Urgences</dt><dd>' + (e.urgence ? "Oui, selon le Ministère" : "Non indiqué") + '</dd>' +
       '</dl>';
     if (e.services.length) h += '<h2>Services indiqués par le Ministère</h2><p class="services">' + e.services.map(esc).join(" · ") + '</p>';
@@ -91,7 +93,7 @@
   P = {
     id: "s", nom: "Structures de santé", court: "Santé",
     bandeau: "annuaire publié par le Ministère de la Santé et du Développement Social, relevé le " + D.source.releve + ".",
-    resume: "Hôpitaux, centres de santé de référence, centres de santé communautaires et services du Ministère, région par région : adresse, téléphone, urgences.",
+    resume: "Hôpitaux, cliniques, centres de santé et services du Ministère, région par région : adresse, téléphone, urgences. Les pharmacies ont leur propre partie.",
     sourceCourte: "Ministère de la Santé, annuaire sanitaire",
     preparer: function () {
       D.etablissements.forEach(function (e) {
@@ -101,7 +103,7 @@
     },
     indexer: function (ajout) {
       D.etablissements.forEach(function (e) {
-        ajout({ nom: e.nom, info: typeNom(e.type), k: Site.norme(e.nom + " " + e.description), h: "#/s/e/" + e.id, chemin: (e.lieu ? e.lieu + ", " : "") + nomRegion(e.region) });
+        ajout({ nom: e.nom, info: typeNom(e.type), k: Site.norme(e.nom + " " + (e.nom_annuaire || "") + " " + e.description), h: "#/s/e/" + e.id, chemin: (e.lieu ? e.lieu + ", " : "") + nomRegion(e.region) });
       });
     },
     route: function (m) {
@@ -120,7 +122,10 @@
         '<h2>Ce qui a été fait sur la liste</h2><ul>' +
         '<li>Pour beaucoup d\'établissements, le Ministère indique le 36061 : c\'est le Numéro vert Santé, pas le numéro de l\'établissement. Le site l\'écrit clairement.</li>' +
         '<li>Quelques noms de région sont mal écrits dans la liste du Ministère. Pour ranger chaque établissement dans sa région du découpage 2023 :<ul>' + cor + '</ul></li>' +
-        '<li>Pas de carte : le Ministère indique lui-même que certaines positions sont approximatives.</li></ul>';
+        '<li>Pas de carte : le Ministère indique lui-même que certaines positions sont approximatives.</li>' +
+        '<li>Les pharmacies de cet annuaire sont dans la partie « Pharmacies ».</li>' +
+        '<li>Les hôpitaux portent leur nom officiel, celui de la page « ' + lien(D.noms_officiels.url, esc(D.noms_officiels.page)) + ' » du Ministère (' + esc(D.noms_officiels.publication) + '). L\'annuaire les écrivait autrement ; la recherche trouve les deux noms :<ul>' +
+        D.noms_officiels.remplacements.map(function (x) { return '<li>« ' + esc(x[0]) + ' » devient « ' + esc(x[1]) + ' »</li>'; }).join("") + '</ul></li></ul>';
     },
     fichiers: [
       ["data/sante-mali.csv", "Un établissement par ligne, avec son type, sa région, son adresse, son téléphone et ses services."],

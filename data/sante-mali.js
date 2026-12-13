@@ -892,7 +892,7 @@ window.SANTE_MALI = {
   },
   {
    "id": 216,
-   "nom": "Hôpital de Gao",
+   "nom": "Hôpital Hangadoumbo Moulaye Touré de Gao",
    "type": "hopital",
    "region_source": "Gao",
    "region": "07",
@@ -901,7 +901,8 @@ window.SANTE_MALI = {
    "horaires": "",
    "urgence": true,
    "description": "Établissement hospitalier régional de Gao",
-   "services": []
+   "services": [],
+   "nom_annuaire": "Hôpital de Gao"
   },
   {
    "id": 214,
@@ -1226,7 +1227,7 @@ window.SANTE_MALI = {
   },
   {
    "id": 125,
-   "nom": "Centre Hospitalier Mère-Enfant - Le Luxembourg",
+   "nom": "Centre Hospitalier Mère-Enfant Le Luxembourg",
    "type": "hopital",
    "region_source": "Bamako",
    "region": "00",
@@ -1249,7 +1250,8 @@ window.SANTE_MALI = {
     "Chirurgie pédiatrique",
     "Bloc opératoire",
     "Chirurgie Cardio-Pédiatrique"
-   ]
+   ],
+   "nom_annuaire": "Centre Hospitalier Mère-Enfant - Le Luxembourg"
   },
   {
    "id": 124,
@@ -1295,7 +1297,7 @@ window.SANTE_MALI = {
   },
   {
    "id": 122,
-   "nom": "Hôpital dermatologie de Bamako",
+   "nom": "Hôpital de Dermatologie de Bamako",
    "type": "hopital",
    "region_source": "Bamako",
    "region": "00",
@@ -1308,7 +1310,8 @@ window.SANTE_MALI = {
     "Laboratoire d’analyses médicales",
     "Pharmacie hospitalière",
     "Dermatologie"
-   ]
+   ],
+   "nom_annuaire": "Hôpital dermatologie de Bamako"
   },
   {
    "id": 121,
@@ -1545,7 +1548,7 @@ window.SANTE_MALI = {
   },
   {
    "id": 36,
-   "nom": "Hôpital de Koulikoro",
+   "nom": "Hôpital Régional de Koulikoro",
    "type": "hopital",
    "region_source": "Koulikoro",
    "region": "02",
@@ -1562,7 +1565,8 @@ window.SANTE_MALI = {
     "Chirurgie générale",
     "Bloc opératoire",
     "Anesthésie-réanimation"
-   ]
+   ],
+   "nom_annuaire": "Hôpital de Koulikoro"
   },
   {
    "id": 47,
@@ -1799,7 +1803,7 @@ window.SANTE_MALI = {
   },
   {
    "id": 30,
-   "nom": "CHU de Kati",
+   "nom": "CHU Pr Bocar Sidy Sall de Kati",
    "type": "hopital",
    "region_source": "Koulikoro",
    "region": "02",
@@ -1834,7 +1838,8 @@ window.SANTE_MALI = {
     "Neurochirurgie",
     "Urologie",
     "Chirurgie viscérale"
-   ]
+   ],
+   "nom_annuaire": "CHU de Kati"
   },
   {
    "id": 41,
@@ -1980,5 +1985,33 @@ window.SANTE_MALI = {
    "description": "Laboratoire d’analyses médicales situé à Bamako.",
    "services": []
   }
- ]
+ ],
+ "noms_officiels": {
+  "page": "Établissements sanitaires publics",
+  "publication": "3 juin 2026",
+  "url": "https://sante.gov.ml/index.php?option=com_content&view=article&id=68&Itemid=107",
+  "remplacements": [
+   [
+    "Hôpital de Gao",
+    "Hôpital Hangadoumbo Moulaye Touré de Gao"
+   ],
+   [
+    "Centre Hospitalier Mère-Enfant - Le Luxembourg",
+    "Centre Hospitalier Mère-Enfant Le Luxembourg"
+   ],
+   [
+    "Hôpital dermatologie de Bamako",
+    "Hôpital de Dermatologie de Bamako"
+   ],
+   [
+    "Hôpital de Koulikoro",
+    "Hôpital Régional de Koulikoro"
+   ],
+   [
+    "CHU de Kati",
+    "CHU Pr Bocar Sidy Sall de Kati"
+   ]
+  ],
+  "en_cours": "Hôpital Militaire de Banankoro, en construction et en phase d’équipement avancé"
+ }
 };

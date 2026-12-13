@@ -396,3 +396,18 @@ blockquote.loi p { margin: 0.05rem 0; } blockquote.loi { padding: 0.35rem 1rem; 
 .pied-droite a { font-weight: 700; }
 .titre-pied { font-weight: 700; }
 @media (max-width: 40rem) { .pied { flex-direction: column; text-align: center; } .pied-droite { text-align: center; } }
+.note-petite { font-size: 0.85rem; }
+
+/* ===== Pharmacies (ocre) ===== */
+:root { --ocre: #6E4200; --ocre-pale: #F5E9D6; } /* blanc sur ocre : 8,6 */
+body.partie-ph { --sec: var(--ocre); --sec-pale: var(--ocre-pale); }
+.cadre-partie.partie-ph { background: var(--ocre); }
+.titre-partie.partie-ph { border-color: var(--ocre); }
+.pastille-ph { background: var(--ocre-pale); }
+.lettres { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.3rem 0 0.6rem; }
+.lettres a { display: inline-block; min-width: 2.1rem; text-align: center; padding: 0.2rem 0.4rem; border: 2px solid var(--sec); border-radius: 4px; color: var(--encre); font-weight: 700; text-decoration: none; background: var(--blanc); }
+.lettres a:hover, .lettres a:focus { background: var(--sec-pale); }
+.ph-lettre { border-top: 1px solid var(--trait); padding-top: 0.2rem; scroll-margin-top: 0.5rem; }
+.ph-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0.15rem 1.5rem; }
+.menu-parties { gap: 0.2rem 0.7rem; }
+.menu-parties { font-size: 0.93rem; gap: 0.2rem 0.6rem; }
