@@ -2,7 +2,7 @@
 
 *Beyrey* veut dire « connaissance, savoir » en songhay, langue nationale du Mali.
 
-Site navigable (PWA, utilisable sans connexion) qui rassemble des données publiques sur le Mali, chacune avec sa source. Ce n'est pas un site de l'État. Il compte pour l'instant huit parties :
+Site navigable (PWA, utilisable sans connexion) qui rassemble des données publiques sur le Mali, chacune avec sa source. Ce n'est pas un site de l'État. Il compte pour l'instant neuf parties :
 
 | Partie | Contenu | Source |
 |---|---|---|
@@ -12,6 +12,7 @@ Site navigable (PWA, utilisable sans connexion) qui rassemble des données publi
 | **Numéros d'urgence** | Protection civile, Police, Gendarmerie, Gestion des crises, Garde nationale, Numéro vert Santé et autres contacts utiles | Ministère de la Santé et du Développement Social, page « Numéros d'urgence » publiée le 29 juin 2026 |
 | **Structures de santé** | hôpitaux, cliniques, centres de santé et services du Ministère, région par région | Ministère de la Santé et du Développement Social, annuaire sanitaire relevé le 12 décembre 2026 |
 | **Pharmacies** | les pharmacies de l'annuaire, par ordre alphabétique | Ministère de la Santé et du Développement Social, annuaire sanitaire relevé le 12 décembre 2026 |
+| **Écoles** | nombre d'écoles par académie d'enseignement, par ordre et par statut | Ministère de l'Éducation nationale, portail porteduc.ml, relevé le 13 décembre 2026 (année non précisée) |
 | **Langues officielles** | article 31 de la Constitution et les 13 langues nationales | Constitution du 22 juillet 2023 ; Journal officiel n°39 du 29 septembre 2017 |
 | **Jours fériés** | les 11 fêtes légales (7 à date fixe, 4 à date variable) | loi n°05-040 du 22 juillet 2005, Journal officiel n°25 du 10 septembre 2005 |
 
@@ -25,7 +26,7 @@ Pour l'ouvrir sur un ordinateur : double-cliquer sur `index.html`.
 |---|---|
 | `index.html`, `style.css` | la page et son apparence |
 | `parties/noyau.js` | ce qui est commun : accueil, recherche, sources, téléchargements |
-| `parties/decoupage.js`, `parties/population.js`, `parties/codes-postaux.js`, `parties/urgences.js`, `parties/jours-feries.js`, `parties/sante.js`, `parties/pharmacies.js`, `parties/langues.js` | les pages de chaque partie |
+| `parties/decoupage.js`, `parties/population.js`, `parties/codes-postaux.js`, `parties/urgences.js`, `parties/jours-feries.js`, `parties/sante.js`, `parties/pharmacies.js`, `parties/ecoles.js`, `parties/langues.js` | les pages de chaque partie |
 | `data/` | les données de chaque partie (JSON, CSV) et les liens sûrs entre parties (`liens.json`) |
 | `docs/` | les textes officiels des lois de 2023 et les Journaux officiels n°25 de 2005 (fêtes légales) et n°39 de 2017 (langues nationales) |
 
