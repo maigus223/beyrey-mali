@@ -1,0 +1,173 @@
+{
+ "source": {
+  "atlas": {
+   "auteur": "Direction Nationale de l'Aménagement du Territoire (DNAT), Ministère de l'Urbanisme, de l'Habitat, des Domaines, de l'Aménagement du Territoire et de la Population",
+   "titre": "Atlas cartographique des infrastructures sanitaires de la République du Mali",
+   "realisation": "septembre 2025",
+   "url": "https://dnat.gouv.ml/wp-content/uploads/2026/01/Atlas_InfrasctructuresSanitairesVF-DNAT-2025.pdf",
+   "pdf": "docs/atlas-infrastructures-sanitaires-dnat-2025.pdf",
+   "total_page": 4,
+   "donnees": "SLIS 2022, DNISS 2022, CPS/SS-SD-PF (indiqué sur les cartes)",
+   "avertissement": "Les données exploitées dans la production de l'Atlas ne sont pas exhaustives (page 2 de l'Atlas)."
+  },
+  "comptes": {
+   "auteur": "Ministère de la Santé et du Développement Social, Cellule de Planification et de Statistique Secteur Santé, Développement Social et Promotion de la Famille",
+   "titre": "Comptes de la santé du Mali, édition 2024",
+   "date": "avril 2026",
+   "reference": "MSDS-2026-000009",
+   "url": "https://www.sante.gov.ml/article-download.php?article=279&slot=1",
+   "pdf": "docs/comptes-de-la-sante-2024.pdf",
+   "tableau": "Tableau 2 : Évolution des indicateurs de couverture (source : SLIS 2024)",
+   "page_pdf": 20
+  }
+ },
+ "total_atlas": 1627,
+ "regions": [
+  {
+   "code": "00",
+   "nom": "District de Bamako",
+   "cscom": 98,
+   "page_pdf_atlas": 86
+  },
+  {
+   "code": "01",
+   "nom": "Kayes",
+   "cscom": 136,
+   "page_pdf_atlas": 10
+  },
+  {
+   "code": "02",
+   "nom": "Koulikoro",
+   "cscom": 139,
+   "page_pdf_atlas": 14
+  },
+  {
+   "code": "03",
+   "nom": "Sikasso",
+   "cscom": 112,
+   "page_pdf_atlas": 18
+  },
+  {
+   "code": "04",
+   "nom": "Ségou",
+   "cscom": 167,
+   "page_pdf_atlas": 22
+  },
+  {
+   "code": "05",
+   "nom": "Mopti",
+   "cscom": 94,
+   "page_pdf_atlas": 26
+  },
+  {
+   "code": "06",
+   "nom": "Tombouctou",
+   "cscom": 117,
+   "page_pdf_atlas": 30
+  },
+  {
+   "code": "07",
+   "nom": "Gao",
+   "cscom": 107,
+   "page_pdf_atlas": 34
+  },
+  {
+   "code": "08",
+   "nom": "Kidal",
+   "cscom": 23,
+   "page_pdf_atlas": 38
+  },
+  {
+   "code": "09",
+   "nom": "Taoudenni",
+   "cscom": 20,
+   "page_pdf_atlas": 42
+  },
+  {
+   "code": "10",
+   "nom": "Ménaka",
+   "cscom": 81,
+   "page_pdf_atlas": 46
+  },
+  {
+   "code": "11",
+   "nom": "Nioro",
+   "cscom": 51,
+   "page_pdf_atlas": 50
+  },
+  {
+   "code": "12",
+   "nom": "Kita",
+   "cscom": 42,
+   "page_pdf_atlas": 54
+  },
+  {
+   "code": "13",
+   "nom": "Dioïla",
+   "cscom": 59,
+   "page_pdf_atlas": 58
+  },
+  {
+   "code": "14",
+   "nom": "Nara",
+   "cscom": 22,
+   "page_pdf_atlas": 62
+  },
+  {
+   "code": "15",
+   "nom": "Bougouni",
+   "cscom": 159,
+   "page_pdf_atlas": 66
+  },
+  {
+   "code": "16",
+   "nom": "Koutiala",
+   "cscom": 56,
+   "page_pdf_atlas": 70
+  },
+  {
+   "code": "17",
+   "nom": "San",
+   "cscom": 54,
+   "page_pdf_atlas": 74
+  },
+  {
+   "code": "18",
+   "nom": "Douentza",
+   "cscom": 20,
+   "page_pdf_atlas": 78
+  },
+  {
+   "code": "19",
+   "nom": "Bandiagara",
+   "cscom": 70,
+   "page_pdf_atlas": 82
+  }
+ ],
+ "fonctionnels": [
+  {
+   "annee": 2019,
+   "cscom": 1404
+  },
+  {
+   "annee": 2020,
+   "cscom": 1479
+  },
+  {
+   "annee": 2021,
+   "cscom": 1534
+  },
+  {
+   "annee": 2022,
+   "cscom": 1605
+  },
+  {
+   "annee": 2023,
+   "cscom": 1632
+  },
+  {
+   "annee": 2024,
+   "cscom": 1676
+  }
+ ]
+}

@@ -166,7 +166,7 @@
     resumeLien: function () { return ""; },
     source: function () {
       return '<p>Les données viennent de la Banque Centrale des États de l\'Afrique de l\'Ouest (BCEAO) :</p><ul>' +
-        '<li>l\'' + lien(D.source.url, "Annuaire des banques, établissements financiers à caractère bancaire et compagnies financières de l'UMOA 2025") + ', partie Mali : siège, numéros et horaires de chaque établissement, et liste de ses agences ;</li>' +
+        '<li>l\'' + lien(D.source.url, "Annuaire des banques, établissements financiers à caractère bancaire et compagnies financières de l'UMOA 2025") + ' (' + lien("docs/annuaire-bceao-2025.pdf", "PDF dans le dossier docs, 2 Mo") + '), partie Mali : siège, numéros et horaires de chaque établissement, et liste de ses agences ;</li>' +
         '<li>la liste des établissements agréés au Mali au 29 juin 2026, pour les deux établissements de paiement et les deux établissements de monnaie électronique, absents de l\'annuaire ;</li>' +
         '<li>le ' + lien(D.source.url_bnda, "site de la BNDA") + ' (pages Agences et Contactez-nous), pour l\'adresse, le téléphone et les services de ses agences.</li></ul>' +
         '<h2>Ce qui a été fait sur la liste</h2><ul>' +
@@ -178,7 +178,8 @@
     },
     fichiers: [
       ["data/banques-mali.csv", "Un siège ou une agence par ligne, avec l'établissement, la région, l'adresse, les numéros, les horaires et la source."],
-      ["data/banques-mali.json", "Les mêmes données, avec la source."]
+      ["data/banques-mali.json", "Les mêmes données, avec la source."],
+      ["docs/annuaire-bceao-2025.pdf", "L'annuaire BCEAO 2025 des banques et établissements financiers de l'UMOA ; partie Mali (2 Mo)."]
     ]
   };
   Site.ajouter(P);

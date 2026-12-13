@@ -37,7 +37,7 @@
     route: function (m) { if (!m[0]) page(); else Site.introuvable(); },
     resumeLien: function () { return ""; },
     source: function () {
-      return '<p>L\'article 31 est recopié de la ' + esc(D.constitution.texte.replace(", article 31", "")) + ', publiée au ' + lien(D.constitution.url, esc(D.constitution.journal)) + '.</p>' +
+      return '<p>L\'article 31 est recopié de la ' + esc(D.constitution.texte.replace(", article 31", "")) + ', publiée au ' + lien(D.constitution.url, esc(D.constitution.journal)) + ', page 4 (' + lien("docs/journal-officiel-2023-13-sp.pdf", "PDF dans le dossier docs, 0,5 Mo") + ').</p>' +
         '<p>La liste des 13 langues vient du ' + esc(D.liste.texte) + ', publié au ' + lien(D.liste.pdf, esc(D.liste.journal)) + ', page ' + D.liste.page + '. Les noms sont recopiés tels qu\'ils y sont écrits, avec leur nom français entre parenthèses.</p>' +
         '<h2>Trois noms rétablis</h2><ul>' + D.langues.filter(function (x) { return x.imprime; }).map(function (x) {
           return '<li>le Journal officiel imprime « ' + esc(x.imprime) + ' » : le site affiche « ' + esc(x.nom) + ' »</li>';
@@ -48,6 +48,7 @@
     fichiers: [
       ["data/langues-mali.csv", "Les 13 langues nationales, avec leur nom français et la façon dont le Journal officiel les imprime."],
       ["data/langues-mali.json", "Les mêmes langues, avec l'article 31 de la Constitution et les sources."],
+      ["docs/journal-officiel-2023-13-sp.pdf", "Le Journal officiel spécial n°13 du 22 juillet 2023, où se trouve la Constitution (article 31 page 4)."],
       ["docs/journal-officiel-2017-39.pdf", "Le Journal officiel n°39 du 29 septembre 2017, où se trouve la liste (page 1528)."]
     ]
   };

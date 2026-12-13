@@ -290,7 +290,7 @@
       '<li>la <b>loi n°2023-006</b> portant création des circonscriptions administratives : les régions, les cercles, les arrondissements et tous les villages, fractions et quartiers avec leur code. ' + lien("docs/loi-2023-006.pdf", "PDF, 16 Mo") + '</li>' +
       '<li>la <b>loi n°2023-007</b> portant création des collectivités territoriales : le nom de chaque commune (article 4 et liste détaillée). ' + lien("docs/loi-2023-007.pdf", "PDF, 12 Mo") + '</li>' +
       '<li>la <b>loi n°2023-005</b> portant statut particulier du District de Bamako : ses 7 arrondissements et ses 102 quartiers avec leur code (annexe). ' + lien("docs/loi-2023-005.pdf", "PDF, 15 Mo") + '</li></ul>' +
-      '<p>La carte des régions est celle de l\'INSTAT (« Carte des régions administratives du Mali », réalisation novembre 2024), page 2 du Répertoire des localités du Mali en 2023. Elle est reproduite sans retouche ; seuls les noms imprimés dessus sont rendus cliquables. Elle écrit « TAOUDENI », « SEGOU » et « DIOILA » : les liens mènent aux régions de Taoudenni, Ségou et Dioïla des lois de 2023.</p>' +
+      '<p>La carte des régions est celle de l\'INSTAT (« Carte des régions administratives du Mali », réalisation novembre 2024), page 2 du Répertoire des localités du Mali en 2023 (' + lien("docs/repertoire-localites-rgph5-2023.pdf", "PDF, 13 Mo") + '). Elle est reproduite sans retouche ; seuls les noms imprimés dessus sont rendus cliquables. Elle écrit « TAOUDENI », « SEGOU » et « DIOILA » : les liens mènent aux régions de Taoudenni, Ségou et Dioïla des lois de 2023.</p>' +
       '<h2>Comment les listes ont été recopiées</h2>' +
       '<p>Les lois existent seulement sous forme de pages scannées. Chaque nom a été lu plusieurs fois et les lectures ont été comparées. Quand elles ne s\'accordaient pas, le nom a été relu directement sur l\'image de la page.</p>' +
       '<p>Les noms sont écrits <b>exactement comme dans la loi</b>, même quand l\'orthographe surprend, et même quand deux localités ont des noms presque pareils. Rien n\'est corrigé ni ajouté.</p>' +
@@ -306,7 +306,8 @@
       ["data/decoupage-mali-2023.json", "L'arbre complet région › cercle › commune › localité, et Bamako : arrondissement › quartier."],
       ["docs/loi-2023-006.pdf", "Loi n°2023-006 : villages, fractions, quartiers et leurs codes (16 Mo)."],
       ["docs/loi-2023-007.pdf", "Loi n°2023-007 : les communes (12 Mo)."],
-      ["docs/loi-2023-005.pdf", "Loi n°2023-005 : le District de Bamako (15 Mo)."]
+      ["docs/loi-2023-005.pdf", "Loi n°2023-005 : le District de Bamako (15 Mo)."],
+      ["docs/repertoire-localites-rgph5-2023.pdf", "Répertoire des localités du Mali en 2023 (INSTAT, RGPH5), d'où vient la carte des régions (13 Mo)."]
     ]
   };
   Site.ajouter(P);
