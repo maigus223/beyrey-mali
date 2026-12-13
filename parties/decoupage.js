@@ -70,7 +70,29 @@
     D.regions.forEach(function (R) {
       h += cadre("#/d/r/" + R.code, esc(R.nom), R.code, pluriel(R.cercles.length, "cercle", "cercles"));
     });
-    montrer(h + "</ul>");
+    montrer(h + "</ul>" + carteRegions());
+  }
+
+  /* Carte des régions : l'image de l'INSTAT, sans retouche. Seuls les noms déjà imprimés
+     sur la carte deviennent cliquables (positions en pixels de l'image de 1385 x 981). */
+  var CARTE = [
+    ["TAOUDENI", "09", 815, 259], ["KIDAL", "08", 1075, 385], ["GAO", "07", 1012, 539], ["MENAKA", "10", 1195, 534],
+    ["TOMBOUCTOU", "06", 808, 562], ["MOPTI", "05", 733, 646], ["DOUENTZA", "18", 869, 638], ["BANDIAGARA", "19", 816, 678],
+    ["NARA", "14", 560, 652], ["NIORO", "11", 450, 659], ["KAYES", "01", 344, 690], ["SEGOU", "04", 649, 700],
+    ["KOULIKORO", "02", 541, 733], ["KITA", "12", 441, 751], ["SAN", "17", 713, 745], ["BAMAKO", "00", 541, 770],
+    ["DIOILA", "13", 590, 800], ["KOUTIALA", "16", 682, 800], ["BOUGOUNI", "15", 536, 850], ["SIKASSO", "03", 645, 853],
+    ["BAMAKO", "00", 161, 211]
+  ];
+  function carteRegions() {
+    var h = '<h2>Carte des régions</h2><p class="aide">Cliquez sur le nom d\'une région pour ouvrir sa page.</p>' +
+      '<div class="carte"><img src="img/carte-regions-instat.jpg" width="1385" height="981" alt="Carte des régions administratives du Mali (INSTAT, novembre 2024)">';
+    CARTE.forEach(function (c) {
+      var w = c[0].length * 11 + 14, ht = 24;
+      var dest = c[1] === "00" ? "#/d/bamako" : "#/d/r/" + c[1];
+      var nom = c[1] === "00" ? "District de Bamako" : "Région " + de(D.regions.filter(function (R) { return R.code === c[1]; })[0].nom);
+      h += '<a class="zone" href="' + dest + '" title="' + esc(nom) + '" aria-label="' + esc(nom) + '" style="left:' + ((c[2] - w / 2) / 13.85).toFixed(2) + '%;top:' + ((c[3] - ht / 2) / 9.81).toFixed(2) + '%;width:' + (w / 13.85).toFixed(2) + '%;height:' + (ht / 9.81).toFixed(2) + '%"></a>';
+    });
+    return h + '</div><p class="aide source-bas">Source : INSTAT-Mali, « Carte des régions administratives du Mali », réalisation novembre 2024, dans le Répertoire des localités du Mali en 2023 (RGPH5), page 2. Carte reproduite sans retouche.</p>';
   }
 
   function pageBamako() {
@@ -268,6 +290,7 @@
       '<li>la <b>loi n°2023-006</b> portant création des circonscriptions administratives : les régions, les cercles, les arrondissements et tous les villages, fractions et quartiers avec leur code. ' + lien("docs/loi-2023-006.pdf", "PDF, 16 Mo") + '</li>' +
       '<li>la <b>loi n°2023-007</b> portant création des collectivités territoriales : le nom de chaque commune (article 4 et liste détaillée). ' + lien("docs/loi-2023-007.pdf", "PDF, 12 Mo") + '</li>' +
       '<li>la <b>loi n°2023-005</b> portant statut particulier du District de Bamako : ses 7 arrondissements et ses 102 quartiers avec leur code (annexe). ' + lien("docs/loi-2023-005.pdf", "PDF, 15 Mo") + '</li></ul>' +
+      '<p>La carte des régions est celle de l\'INSTAT (« Carte des régions administratives du Mali », réalisation novembre 2024), page 2 du Répertoire des localités du Mali en 2023. Elle est reproduite sans retouche ; seuls les noms imprimés dessus sont rendus cliquables. Elle écrit « TAOUDENI », « SEGOU » et « DIOILA » : les liens mènent aux régions de Taoudenni, Ségou et Dioïla des lois de 2023.</p>' +
       '<h2>Comment les listes ont été recopiées</h2>' +
       '<p>Les lois existent seulement sous forme de pages scannées. Chaque nom a été lu plusieurs fois et les lectures ont été comparées. Quand elles ne s\'accordaient pas, le nom a été relu directement sur l\'image de la page.</p>' +
       '<p>Les noms sont écrits <b>exactement comme dans la loi</b>, même quand l\'orthographe surprend, et même quand deux localités ont des noms presque pareils. Rien n\'est corrigé ni ajouté.</p>' +
