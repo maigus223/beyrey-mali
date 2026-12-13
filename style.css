@@ -431,3 +431,11 @@ table.tableau thead th { background: var(--sec-pale); }
 .carte img { display: block; width: 100%; height: auto; }
 .carte .zone { position: absolute; border: 2px solid transparent; border-radius: 4px; }
 .carte .zone:hover, .carte .zone:focus { border-color: var(--sec); background: rgba(255, 255, 255, 0.35); outline: none; }
+
+/* ===== Banques (indigo) ===== */
+:root { --indigo: #2E2A6B; --indigo-pale: #E9E8F5; } /* blanc sur indigo : 13,1 */
+body.partie-bq { --sec: var(--indigo); --sec-pale: var(--indigo-pale); }
+.cadre-partie.partie-bq { background: var(--indigo); }
+.titre-partie.partie-bq { border-color: var(--indigo); }
+.pastille-bq { background: var(--indigo-pale); }
+.avis { border-left: 4px solid var(--sec); background: var(--sec-pale); padding: 0.4rem 0.6rem; margin: 0.4rem 0; color: var(--encre); }
