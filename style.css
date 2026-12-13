@@ -271,15 +271,8 @@ body.partie-cp { --sec: var(--brique);    --sec-pale: var(--brique-pale); }
 .fiche dd { margin: 0; }
 
 /* Grands cercles et grandes communes : nom et chiffre sur une seule ligne */
-.grille.dense { grid-template-columns: repeat(auto-fill, minmax(13.2rem, 1fr)); gap: 0.35rem; }
-.dense .cadre { flex-direction: row; align-items: center; justify-content: space-between; padding: 0.22rem 0.55rem; gap: 0.4rem; }
-.dense .cadre .titre { font-size: 0.9rem; min-width: 0; overflow-wrap: break-word; }
-.dense .cadre .pop { font-size: 0.95rem; white-space: nowrap; }
-.dense .timbre { font-size: 0.82rem; padding: 0 0.3rem; }
-.dense .cadre .bas > span:last-child { display: none; }
 
 @media (max-width: 40rem) {
-  .grille.dense { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grand .total { font-size: 2.1rem; }
   .grand-timbre .timbre { font-size: 2rem; }
 }
@@ -342,3 +335,64 @@ body.partie-jf { --sec: var(--olive); --sec-pale: var(--olive-pale); }
 .cadre.contact .numeros a { color: var(--sec); }
 .deux-feries .liste .ligne { padding: 0.3rem 0.9rem; }
 .source-bas { margin-top: 0.3rem; } .cadre.urgence .detail { line-height: 1.25; }
+
+/* ===== Structures de santé (sarcelle) et Langues officielles (framboise) ===== */
+:root {
+  --sarcelle: #00585E;  /* Santé - blanc dessus : 8,2 */
+  --sarcelle-pale: #DDF0EF;
+  --framboise: #8A1C4A; /* Langues - blanc dessus : 9,0 */
+  --framboise-pale: #F6E1EA;
+}
+body.partie-s  { --sec: var(--sarcelle);  --sec-pale: var(--sarcelle-pale); }
+body.partie-lg { --sec: var(--framboise); --sec-pale: var(--framboise-pale); }
+.cadre-partie.partie-s { background: var(--sarcelle); }
+.cadre-partie.partie-lg { background: var(--framboise); }
+.titre-partie.partie-s { border-color: var(--sarcelle); }
+.titre-partie.partie-lg { border-color: var(--framboise); }
+.pastille-s { background: var(--sarcelle-pale); }
+.pastille-lg { background: var(--framboise-pale); }
+.cadre.vide-region { background: var(--sable); border-style: dashed; }
+h2.groupe { font-size: 1rem; margin: 0.5rem 0 0.25rem; }
+.sante .cadre { justify-content: flex-start; }
+.urg { flex: none; font-size: 0.75rem; font-weight: 700; border: 1px solid var(--encre); border-radius: 3px; padding: 0 0.3rem; background: var(--sec-pale); margin-left: auto; }
+.sous-titre { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.services { columns: 3 14rem; margin: 0; padding-left: 1.2rem; }
+.services li { break-inside: avoid; }
+blockquote.loi { margin: 0.4rem 0 0.6rem; padding: 0.5rem 1rem; background: var(--blanc); border-left: 6px solid var(--sec); border-radius: 4px; max-width: 52rem; }
+blockquote.loi p { margin: 0.15rem 0; font-size: 1.05rem; }
+blockquote.loi .qui { font-weight: 700; font-size: 0.95rem; }
+.grille.langues { grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: 0.4rem; }
+.cadre.langue { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 0.5rem; padding: 0.35rem 0.75rem; }
+.cadre.langue .titre { font-size: 1.15rem; }
+/* sept parties : le menu tient sur une ligne, Sources et Télécharger passent en bas de page */
+.liens-pied a { color: var(--encre); font-weight: 700; }
+.grille.parties { grid-template-columns: repeat(auto-fill, minmax(16.5rem, 1fr)); gap: 0.6rem; }
+.cadre-partie { padding: 0.65rem 0.85rem; gap: 0.25rem; }
+.cadre-partie .nom-partie { font-size: 1.2rem; }
+.cadre-partie .resume { font-size: 0.95rem; line-height: 1.35; }
+.sante .cadre { padding: 0.15rem 0.5rem; }
+.sante .cadre .titre { font-size: 0.86rem; }
+h2.groupe { margin: 0.35rem 0 0.15rem; font-size: 0.95rem; }
+.services { columns: 4 12rem; font-size: 0.92rem; line-height: 1.35; }
+.pied { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.1rem 2rem; }
+.colonnes-sante { columns: 4 15rem; column-gap: 1.5rem; }
+.colonnes-sante h2.groupe { break-after: avoid; margin-top: 0; padding-top: 0.3rem; }
+.liste-sante { list-style: none; margin: 0 0 0.3rem; padding: 0; }
+.liste-sante li { font-size: 0.92rem; line-height: 1.3; padding: 0.08rem 0; }
+.liste-sante a { color: var(--encre); font-weight: 700; }
+.liste-sante .urg { font-size: 0.68rem; }
+p.services { columns: auto; margin: 0; max-width: 60rem; font-size: 0.95rem; line-height: 1.45; }
+.liste-sante .long { font-size: 0.8rem; }
+.cadre.langue { flex-wrap: wrap; row-gap: 0; }
+.grille.langues { grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr)); }
+.grille.langues { grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); }
+.liste-sante li { line-height: 1.2; padding: 0.06rem 0; font-size: 0.9rem; }
+.liste-sante .long { font-size: 0.78rem; }
+.pied .windila { color: #0b4a45; font-weight: 700; } /* vert windila : 9,4 sur sable */
+blockquote.loi p { margin: 0.05rem 0; } blockquote.loi { padding: 0.35rem 1rem; }
+/* Bas de page en deux : à gauche Beyrey, à droite « Du même auteur » et « Partenaires » */
+.pied { justify-content: space-between; align-items: center; text-align: left; gap: 0.3rem 2rem; }
+.pied-droite { text-align: right; }
+.pied-droite a { font-weight: 700; }
+.titre-pied { font-weight: 700; }
+@media (max-width: 40rem) { .pied { flex-direction: column; text-align: center; } .pied-droite { text-align: center; } }

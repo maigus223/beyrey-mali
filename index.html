@@ -26,8 +26,8 @@
     <a href="#/cp/">Codes postaux</a>
     <a href="#/u/">Urgences</a>
     <a href="#/jf/">Jours fériés</a>
-    <a href="#/source">Sources</a>
-    <a href="#/telecharger">Télécharger</a>
+    <a href="#/s/">Santé</a>
+    <a href="#/lg/">Langues</a>
   </nav>
 </header>
 <p class="bandeau-partie" id="bandeau-partie" hidden></p>
@@ -37,8 +37,12 @@
 </main>
 
 <footer class="pied">
-  <p>Réalisé par Mahamadou Issiaka MAIGA (MAIGUS) - <a class="ayneha" href="https://ayneha.org">ayneha.org</a></p>
-  <p id="etat-hors-ligne"></p>
+  <div class="pied-gauche">
+    <p class="liens-pied"><a href="#/source">Sources des données</a> - <a href="#/telecharger">Télécharger les données</a></p>
+    <p>Réalisé par Mahamadou Issiaka MAIGA (MAIGUS)</p>
+    <p id="etat-hors-ligne"></p>
+  </div>
+  <div class="pied-droite" id="pied-droite"></div>
 </footer>
 
 <!-- Données de chaque partie -->
@@ -47,14 +51,19 @@
 <script src="data/codes-postaux-mali.js"></script>
 <script src="data/urgences-mali.js"></script>
 <script src="data/jours-feries-mali.js"></script>
+<script src="data/sante-mali.js"></script>
+<script src="data/langues-mali.js"></script>
 <script src="data/liens.js"></script>
 <!-- Le noyau, puis une ligne par partie : pour ajouter une partie, ajouter ses deux lignes ici -->
+<script src="data/partenaires.js"></script>
 <script src="parties/noyau.js"></script>
 <script src="parties/decoupage.js"></script>
 <script src="parties/population.js"></script>
 <script src="parties/codes-postaux.js"></script>
 <script src="parties/urgences.js"></script>
 <script src="parties/jours-feries.js"></script>
+<script src="parties/sante.js"></script>
+<script src="parties/langues.js"></script>
 <script>Site.demarrer();</script>
 </body>
 </html>

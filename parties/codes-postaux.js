@@ -96,7 +96,7 @@
     var h = ariane(R.bamako ? [[R.nom]] : [[R.nom, "#/cp/r/" + R.id], [titre]]) +
       '<div class="tete"><h1>' + esc(titre) + '</h1>' +
       '<p class="chiffres"><span>' + pluriel(C.communes.length, "commune", "communes") + '</span><span>' + pluriel(C.nbLoc, "localité", "localités") + '</span></p></div>' +
-      '<ul class="grille' + (C.communes.length > 20 ? ' dense' : '') + '">';
+      '<ul class="grille">';
     C.communes.forEach(function (K) {
       h += cadre("#/cp/k/" + K.id, esc(K.nom), timbre(K.code), pluriel(K.localites.length, "localité", "localités"));
     });

@@ -81,7 +81,7 @@
     var titre = R.bamako ? R.nom : nomC(C), src = R.bamako ? R : C;
     var h = ariane(R.bamako ? [[R.nom]] : [[nomR(R), "#/p/r/" + R.id], [titre]]) +
       '<div class="tete"><h1>' + esc(titre) + '</h1></div>' + grandChiffre(src) +
-      '<ul class="grille' + (C.communes.length > 20 ? " dense" : "") + '">';
+      '<ul class="grille">';
     C.communes.forEach(function (K) {
       h += cadre("#/p/k/" + K.id, esc(R.bamako ? nomK(K, R) : K.nom) + (K.ur === "U" ? ' <span class="etiquette">urbaine</span>' : ""), K.t, pluriel(K.localites.length, "localité", "localités"));
     });
@@ -89,8 +89,7 @@
   }
 
   function cadresLoc(K, ici) {
-    var dense = K.localites.length > 20;
-    return '<ul class="grille' + (dense ? " dense" : "") + '">' + K.localites.map(function (L) {
+    return '<ul class="grille">' + K.localites.map(function (L) {
       return '<li><a class="cadre' + (L === ici ? ' ici" aria-current="page' : '') + '" href="#/p/l/' + L.id + '"><span class="titre">' + esc(L.nom) + '</span>' +
         '<span class="bas"><span class="pop">' + nb(L.t) + '</span><span>' + milieu(L.ur) + '</span></span></a></li>';
     }).join("") + "</ul>";

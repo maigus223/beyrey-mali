@@ -1,11 +1,11 @@
 /* Garde le site sur le téléphone pour l'utiliser sans connexion.
    Changez VERSION à chaque mise à jour : les téléphones prendront la nouvelle version.
    Les PDF des lois ne sont pas gardés d'avance (trop lourds) : ils s'ouvrent quand on est connecté. */
-var VERSION = "beyrey-v3";
+var VERSION = "beyrey-v4";
 var FICHIERS = [
   "./", "index.html", "style.css", "manifest.webmanifest",
-  "parties/noyau.js", "parties/decoupage.js", "parties/population.js", "parties/codes-postaux.js", "parties/urgences.js", "parties/jours-feries.js",
-  "data/decoupage-mali-2023.js", "data/population-mali.js", "data/codes-postaux-mali.js", "data/liens.js", "data/urgences-mali.js", "data/jours-feries-mali.js",
+  "parties/noyau.js", "parties/decoupage.js", "parties/population.js", "parties/codes-postaux.js", "parties/urgences.js", "parties/jours-feries.js", "parties/sante.js", "parties/langues.js",
+  "data/decoupage-mali-2023.js", "data/population-mali.js", "data/codes-postaux-mali.js", "data/liens.js", "data/partenaires.js", "data/urgences-mali.js", "data/jours-feries-mali.js", "data/sante-mali.js", "data/langues-mali.js",
   "fonts/atkinson-hyperlegible-latin-400-normal.woff2", "fonts/atkinson-hyperlegible-latin-700-normal.woff2",
   "icons/icon-192.png", "icons/icon-512.png"
 ];

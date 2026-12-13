@@ -15,9 +15,9 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   };
-  // « Ségou », « SEGOU », « segou » et « Sé-gou » donnent tous « SEGOU »
+  // « Ségou », « SEGOU », « segou » et « Sé-gou » donnent tous « SEGOU » ; ɔ, ŋ, ɛ et ɲ comptent comme o, n, e et ny
   Site.norme = function (s) {
-    return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    return String(s).replace(/[ɔƆ]/g, "o").replace(/[ŋŊ]/g, "n").replace(/[ɛƐ]/g, "e").replace(/[ɲƝ]/g, "ny").normalize("NFD").replace(/[̀-ͯ]/g, "").toUpperCase().replace(/[^A-Z0-9]/g, "");
   };
   Site.nb = function (n) { return n.toLocaleString("fr-FR"); };
   Site.pluriel = function (n, un, plusieurs) { return Site.nb(n) + " " + (n > 1 ? plusieurs : un); };
@@ -181,7 +181,20 @@
     activerCopie();
   }
 
+  // Bas de page, partie droite : lue dans data/partenaires.js (rien à changer ici pour ajouter un site)
+  function piedDroite() {
+    var z = document.getElementById("pied-droite"), P = window.PARTENAIRES, esc = Site.esc;
+    if (!z || !P) return;
+    function bloc(titre, l) {
+      if (!l || !l.length) return "";
+      return '<p><span class="titre-pied">' + titre + '</span> ' + l.map(function (x) {
+        return '<a href="' + esc(x.adresse) + '" style="color:' + esc(x.couleur || "#1A1A1A") + '">' + esc(x.nom) + '</a>';
+      }).join(" - ") + '</p>';
+    }
+    z.innerHTML = bloc("Du même auteur :", P.memeAuteur) + bloc("Partenaires :", P.partenaires);
+  }
   Site.demarrer = function () {
+    piedDroite();
     vue = document.getElementById("vue");
     champ = document.getElementById("q");
     Site.LIENS = window.LIENS_LOCALITES || { d2p: {}, p2d: {}, d2cp: {}, cp2d: {} };
