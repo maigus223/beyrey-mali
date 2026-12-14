@@ -122,6 +122,7 @@
       '<li>population et code administratif : le nom de la localité se retrouve exactement, dans la même commune, dans les deux sources ;</li>' +
       '<li>code postal : la localité est la seule de ce nom dans tout le pays, dans les deux sources, et ses anciennes et nouvelles régions correspondent.</li></ul>' +
       '<p>Sinon, un lien permet de chercher ce nom dans l\'autre partie.</p>' +
+      '<h2>Le compteur de visites</h2><p>Le nombre de visites affiché en bas de page vient de ' + Site.lien("https://www.goatcounter.com", "GoatCounter") + ', un service de statistiques qui ne collecte aucune donnée personnelle et ne dépose aucun cookie. Une visite est comptée quand le site est ouvert en ligne ; GoatCounter regroupe lui-même les visites d\'une même personne. Sans connexion, rien n\'est envoyé et le compteur ne s\'affiche pas.</p>' +
       '<h2>Signaler une erreur</h2><p>Écrivez à ' + Site.lien("mailto:gwokmt2q@duck.com", "gwokmt2q@duck.com") + ' en donnant le nom de la localité, sa commune et la partie du site.</p></div>';
     Site.montrer(null, h, "Sources");
   }

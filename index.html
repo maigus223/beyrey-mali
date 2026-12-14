@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beyrey - le Mali en données</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beyrey">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Beyrey - le Mali en données">
+<meta property="og:description" content="Découpage 2023, population et code postal de chaque localité, santé, pharmacies, écoles, banques, langues : des données publiques sur le Mali, chacune avec sa source. Gratuit, fonctionne sans connexion.">
+<meta property="og:url" content="https://maigus223.github.io/beyrey-mali/">
+<meta property="og:image" content="https://maigus223.github.io/beyrey-mali/img/apercu-beyrey.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Beyrey - le Mali en données, chacune avec sa source">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Beyrey (« connaissance, savoir » en songhay) : des données publiques sur le Mali, chacune avec sa source. Code administratif, population et code postal de chaque localité. Fonctionne sans connexion.">
 <meta name="theme-color" content="#33291F">
 <link rel="manifest" href="manifest.webmanifest">
@@ -43,6 +54,7 @@
   <div class="pied-gauche">
     <p class="liens-pied"><a href="#/source">Sources des données</a> - <a href="#/telecharger">Télécharger les données</a></p>
     <p>Réalisé par Mahamadou Issiaka MAIGA (MAIGUS)</p>
+    <p id="visites" hidden></p>
     <p id="etat-hors-ligne"></p>
   </div>
   <div class="pied-droite" id="pied-droite"></div>
@@ -63,6 +75,7 @@
 <script src="data/liens.js"></script>
 <!-- Le noyau, puis une ligne par partie : pour ajouter une partie, ajouter ses deux lignes ici -->
 <script src="data/partenaires.js"></script>
+<script src="parties/visites.js"></script>
 <script src="parties/noyau.js"></script>
 <script src="parties/decoupage.js"></script>
 <script src="parties/population.js"></script>

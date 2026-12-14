@@ -1,0 +1,34 @@
+/* Compteur de visites (GoatCounter, compte « beyrey »).
+   - Une visite est envoyée à chaque ouverture du site en ligne. GoatCounter ne garde
+     aucune donnée personnelle et regroupe lui-même les visites d'une même personne.
+   - Rien n'est envoyé quand le site est ouvert depuis l'ordinateur (file://) ni sans connexion.
+   - Le pied de page affiche « Visites : aujourd'hui X - total Y ». Si GoatCounter ne répond
+     pas (hors ligne), la ligne reste cachée : on n'affiche jamais un chiffre inventé. */
+(function () {
+  "use strict";
+  var COMPTE = "https://beyrey.goatcounter.com";
+  if (location.protocol !== "https:" || !navigator.onLine) return;
+
+  // 1. Compter la visite (petite image invisible, la méthode prévue par GoatCounter)
+  var img = new Image();
+  img.src = COMPTE + "/count?p=" + encodeURIComponent(location.pathname) +
+    "&t=" + encodeURIComponent(document.title) +
+    "&r=" + encodeURIComponent(document.referrer) + "&rnd=" + Math.random().toString(36).slice(2);
+
+  // 2. Lire les totaux et les afficher
+  function nombre(x) { var n = parseInt(String(x).replace(/\D/g, ""), 10); return isNaN(n) ? null : n; }
+  function joli(n) { return n.toLocaleString("fr-FR"); }
+  function lire(url) { return fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }
+  var j = new Date(), auj = j.getUTCFullYear() + "-" + ("0" + (j.getUTCMonth() + 1)).slice(-2) + "-" + ("0" + j.getUTCDate()).slice(-2);
+  Promise.all([lire(COMPTE + "/counter/TOTAL.json"), lire(COMPTE + "/counter/TOTAL.json?start=" + auj)]).then(function (r) {
+    var total = nombre(r[0].count), jour = nombre(r[1].count);
+    if (total === null || jour === null) return;
+    function poser() {
+      var p = document.getElementById("visites");
+      if (!p) return setTimeout(poser, 100);
+      p.textContent = "Visites : aujourd'hui " + joli(jour) + " - total " + joli(total);
+      p.hidden = false;
+    }
+    poser();
+  }).catch(function () {});
+})();
