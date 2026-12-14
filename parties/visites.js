@@ -10,8 +10,10 @@
   if (location.protocol !== "https:" || !navigator.onLine) return;
 
   // 1. Compter la visite (petite image invisible, la méthode prévue par GoatCounter)
+  // Toujours le même chemin (« /beyrey-mali/ »), même si l'adresse se termine par index.html
+  var CHEMIN = location.pathname.replace(/index\.html$/, "");
   var img = new Image();
-  img.src = COMPTE + "/count?p=" + encodeURIComponent(location.pathname) +
+  img.src = COMPTE + "/count?p=" + encodeURIComponent(CHEMIN) +
     "&t=" + encodeURIComponent(document.title) +
     "&r=" + encodeURIComponent(document.referrer) + "&rnd=" + Math.random().toString(36).slice(2);
 
@@ -20,7 +22,10 @@
   function joli(n) { return n.toLocaleString("fr-FR"); }
   function lire(url) { return fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }); }
   var j = new Date(), auj = j.getUTCFullYear() + "-" + ("0" + (j.getUTCMonth() + 1)).slice(-2) + "-" + ("0" + j.getUTCDate()).slice(-2);
-  Promise.all([lire(COMPTE + "/counter/TOTAL.json"), lire(COMPTE + "/counter/TOTAL.json?start=" + auj)]).then(function (r) {
+  // On lit le compteur du chemin du site : celui de « TOTAL » chez GoatCounter n'est pas
+  // mis à jour tout de suite (vérifié le 14 décembre 2026), celui du chemin l'est.
+  var URL_COMPTEUR = COMPTE + "/counter/" + encodeURIComponent(CHEMIN) + ".json";
+  Promise.all([lire(URL_COMPTEUR), lire(URL_COMPTEUR + "?start=" + auj)]).then(function (r) {
     var total = nombre(r[0].count), jour = nombre(r[1].count);
     if (total === null || jour === null) return;
     function poser() {
