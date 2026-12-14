@@ -25,7 +25,11 @@
   // On lit le compteur du chemin du site : celui de « TOTAL » chez GoatCounter n'est pas
   // mis à jour tout de suite (vérifié le 14 décembre 2026), celui du chemin l'est.
   var URL_COMPTEUR = COMPTE + "/counter/" + encodeURIComponent(CHEMIN) + ".json";
-  Promise.all([lire(URL_COMPTEUR), lire(URL_COMPTEUR + "?start=" + auj)]).then(function (r) {
+  // Sans date, GoatCounter renvoie un chiffre ancien gardé en mémoire (vu le 14 décembre 2026 :
+  // « total 3 » pour « aujourd'hui 4 »). Avec une date de début, le chiffre est à jour.
+  // Le total part donc du jour où le compteur a été installé : le 14 décembre 2026.
+  var DEBUT = "2026-12-14";
+  Promise.all([lire(URL_COMPTEUR + "?start=" + DEBUT), lire(URL_COMPTEUR + "?start=" + auj)]).then(function (r) {
     var total = nombre(r[0].count), jour = nombre(r[1].count);
     if (total === null || jour === null) return;
     function poser() {

@@ -1,7 +1,7 @@
 /* Garde le site sur le téléphone pour l'utiliser sans connexion.
    Changez VERSION à chaque mise à jour : les téléphones prendront la nouvelle version.
    Les PDF des lois ne sont pas gardés d'avance (trop lourds) : ils s'ouvrent quand on est connecté. */
-var VERSION = "beyrey-v11";
+var VERSION = "beyrey-v12";
 var FICHIERS = [
   "./", "index.html", "style.css", "img/carte-regions-instat.jpg", "manifest.webmanifest",
   "parties/visites.js", "parties/noyau.js", "parties/decoupage.js", "parties/population.js", "parties/codes-postaux.js", "parties/urgences.js", "parties/jours-feries.js", "parties/sante.js", "parties/pharmacies.js", "parties/banques.js", "parties/ecoles.js", "parties/langues.js",
