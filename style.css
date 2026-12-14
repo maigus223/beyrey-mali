@@ -441,3 +441,7 @@ body.partie-bq { --sec: var(--indigo); --sec-pale: var(--indigo-pale); }
 .avis { border-left: 4px solid var(--sec); background: var(--sec-pale); padding: 0.4rem 0.6rem; margin: 0.4rem 0; color: var(--encre); }
 table.tableau td:first-child, table.tableau th:first-child { text-align: left; }
 table.tableau tr.total td { font-weight: 700; }
+
+/* Pharmacies : cercle > commune > groupe, trois niveaux bien distincts */
+h3 + h4.groupe, h4.groupe { font-size: 1rem; font-weight: 700; margin: 0.5rem 0 0.15rem; }
+.partie-ph h2 { border-bottom: 2px solid var(--sec); padding-bottom: 0.15rem; }

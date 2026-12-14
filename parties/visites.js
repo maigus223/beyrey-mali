@@ -29,7 +29,12 @@
   // « total 3 » pour « aujourd'hui 4 »). Avec une date de début, le chiffre est à jour.
   // Le total part donc du jour où le compteur a été installé : le 14 décembre 2026.
   var DEBUT = "2026-12-14";
-  Promise.all([lire(URL_COMPTEUR + "?start=" + DEBUT), lire(URL_COMPTEUR + "?start=" + auj)]).then(function (r) {
+  // GoatCounter garde aussi en mémoire chaque demande identique (« total 4 » pendant des heures
+  // alors que le tableau de bord en comptait 10). On ajoute donc une date de fin lointaine qui
+  // change chaque seconde (entre l'an 2100 et l'an 9000, vérifiées acceptées) : la demande est
+  // nouvelle à chaque seconde et le chiffre est toujours à jour.
+  var fin = new Date(Date.UTC(2100, 0, 1) + (Math.floor(Date.now() / 1000) % 2500000) * 86400000).toISOString().slice(0, 10);
+  Promise.all([lire(URL_COMPTEUR + "?start=" + DEBUT + "&end=" + fin), lire(URL_COMPTEUR + "?start=" + auj + "&end=" + fin)]).then(function (r) {
     var total = nombre(r[0].count), jour = nombre(r[1].count);
     if (total === null || jour === null) return;
     function poser() {
