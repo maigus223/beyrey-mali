@@ -445,3 +445,43 @@ table.tableau tr.total td { font-weight: 700; }
 /* Pharmacies : cercle > commune > groupe, trois niveaux bien distincts */
 h3 + h4.groupe, h4.groupe { font-size: 1rem; font-weight: 700; margin: 0.5rem 0 0.15rem; }
 .partie-ph h2 { border-bottom: 2px solid var(--sec); padding-bottom: 0.15rem; }
+
+/* ===== Tribunaux (violet) ===== */
+:root { --violet: #4E2A84; --violet-pale: #ECE5F6; } /* blanc sur violet : 10,6 */
+body.partie-tr { --sec: var(--violet); --sec-pale: var(--violet-pale); }
+.cadre-partie.partie-tr { background: var(--violet); }
+.titre-partie.partie-tr { border-color: var(--violet); }
+.pastille-tr { background: var(--violet-pale); }
+ul.ressort { margin: 0.2rem 0 0.6rem; padding-left: 1.3rem; max-width: 52rem; }
+ul.ressort li { margin: 0.15rem 0; }
+
+/* ===== Enseignement supérieur (vert pin) ===== */
+:root { --pin: #2C5A1E; --pin-pale: #E4EFDD; } /* blanc sur pin : 8,1 */
+body.partie-es { --sec: var(--pin); --sec-pale: var(--pin-pale); }
+.cadre-partie.partie-es { background: var(--pin); }
+.titre-partie.partie-es { border-color: var(--pin); }
+.pastille-es { background: var(--pin-pale); }
+.lettres a[aria-current] { background: var(--sec); color: var(--blanc); }
+/* Tribunaux et enseignement supérieur : le texte sous le nom est une phrase, alignée à gauche */
+.partie-tr .cadre .compte, .partie-es .cadre .compte { text-align: left; line-height: 1.35; }
+
+/* ===== Téléphone : menu derrière le bouton à trois traits ===== */
+.menu-bouton { display: none; }
+@media (max-width: 40rem) {
+  .marque { order: 0; }
+  .menu-bouton {
+    order: 1; display: inline-flex; align-items: center; gap: 0.45rem; margin-left: auto;
+    background: transparent; color: var(--blanc); border: 2px solid rgba(255,255,255,0.75); border-radius: 6px;
+    padding: 0.35rem 0.6rem; font: inherit; font-size: 0.95rem; font-weight: 700; cursor: pointer; min-height: 2.5rem;
+  }
+  .menu-bouton:focus-visible { outline: 3px solid var(--blanc); outline-offset: 2px; }
+  .barres { display: inline-flex; flex-direction: column; gap: 4px; width: 20px; }
+  .barres span { display: block; height: 2px; background: var(--blanc); border-radius: 2px; transition: transform 0.15s, opacity 0.15s; }
+  .menu-ouvert .barres span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .menu-ouvert .barres span:nth-child(2) { opacity: 0; }
+  .menu-ouvert .barres span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+  .recherche-zone { order: 2; flex-basis: 100%; max-width: none; }
+  .menu-parties { order: 3; flex-basis: 100%; display: none; }
+  .menu-ouvert .menu-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid rgba(255,255,255,0.35); padding-top: 0.2rem; font-size: 1rem; }
+  .menu-ouvert .menu-parties a { padding: 0.55rem 0.2rem; border-bottom: 1px solid rgba(255,255,255,0.2); }
+}

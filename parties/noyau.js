@@ -153,7 +153,12 @@
       else if (e.k.indexOf(k) === 0) debut.push(e);
       else if (k.length > 2 && e.k.indexOf(k) > 0) dedans.push(e);
     });
-    var res = debut.concat(dedans);
+    // Plusieurs mots (« tribunal gao ») : on trouve aussi les fiches qui les contiennent tous, dans n'importe quel ordre
+    var mots = String(q).split(/\s+/).map(Site.norme).filter(function (m) { return m.length > 1; }), tous = [];
+    if (!estCode && mots.length > 1) Site.index.forEach(function (e) {
+      if (debut.indexOf(e) < 0 && dedans.indexOf(e) < 0 && mots.every(function (m) { return e.k.indexOf(m) >= 0; })) tous.push(e);
+    });
+    var res = debut.concat(dedans, tous);
     document.body.className = "accueil";
     document.getElementById("bandeau-partie").hidden = true;
     var h = '<h1 class="resultat-titre">' + (res.length ? Site.pluriel(res.length, "résultat", "résultats") + ' pour « ' + Site.esc(q) + ' »' : 'Aucun résultat pour « ' + Site.esc(q) + ' »') + '</h1>';
@@ -194,8 +199,18 @@
     }
     z.innerHTML = bloc("Du même auteur :", P.memeAuteur) + bloc("Partenaires :", P.partenaires);
   }
+  // Téléphone : le menu des parties est rangé derrière le bouton à trois traits
+  function menuTelephone() {
+    var b = document.getElementById("menu-bouton"), entete = document.querySelector(".bandeau");
+    if (!b || !entete) return;
+    function ouvrir(oui) { entete.classList.toggle("menu-ouvert", oui); b.setAttribute("aria-expanded", oui ? "true" : "false"); }
+    b.addEventListener("click", function () { ouvrir(!entete.classList.contains("menu-ouvert")); });
+    window.addEventListener("hashchange", function () { ouvrir(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") ouvrir(false); });
+  }
   Site.demarrer = function () {
     piedDroite();
+    menuTelephone();
     vue = document.getElementById("vue");
     champ = document.getElementById("q");
     Site.LIENS = window.LIENS_LOCALITES || { d2p: {}, p2d: {}, d2cp: {}, cp2d: {} };
