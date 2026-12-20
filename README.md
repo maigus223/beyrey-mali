@@ -2,7 +2,7 @@
 
 *Beyrey* veut dire « connaissance, savoir » en songhay, langue nationale du Mali.
 
-Site navigable (PWA, utilisable sans connexion) qui rassemble des données publiques sur le Mali, chacune avec sa source. Ce n'est pas un site de l'État. Il compte pour l'instant douze parties :
+Site navigable (PWA, utilisable sans connexion) qui rassemble des données publiques sur le Mali, chacune avec sa source. Ce n'est pas un site de l'État. Il compte pour l'instant treize parties :
 
 | Partie | Contenu | Source |
 |---|---|---|
@@ -18,6 +18,7 @@ Site navigable (PWA, utilisable sans connexion) qui rassemble des données publi
 | **Jours fériés** | les 11 fêtes légales (7 à date fixe, 4 à date variable) | loi n°05-040 du 22 juillet 2005, Journal officiel n°25 du 10 septembre 2005 |
 | **Tribunaux** | cours d'appel, cours administratives d'appel et tribunaux (grande instance, instance, commerce, travail, administratifs), avec les communes que couvre chacun (communes d'avant 2023) | décret n°2011-580/P-RM du 13 septembre 2011, version consolidée du SGG au 20 avril 2019 |
 | **Enseignement supérieur** | universités publiques, grandes écoles et instituts publics, établissements privés avec leur lieu et leurs actes de création et d'ouverture | DGESRS (Ministère de l'Enseignement Supérieur), site relevé le 20 décembre 2026 |
+| **Ambassades** | les postes diplomatiques et consulaires du Mali à l'étranger, avec les pays et les organisations internationales que couvre chacun | décret n°2012-070/P-RM du 2 février 2012, Journal officiel n°08 du 24 février 2012 ; modification : décret n°2012-477/P-RM du 20 août 2012 |
 
 Sur la fiche d'une localité, les informations des autres parties s'affichent seulement quand le lien est sûr. Une seule recherche cherche dans toutes les parties.
 
@@ -29,9 +30,9 @@ Pour l'ouvrir sur un ordinateur : double-cliquer sur `index.html`.
 |---|---|
 | `index.html`, `style.css` | la page et son apparence |
 | `parties/noyau.js` | ce qui est commun : accueil, recherche, sources, téléchargements |
-| `parties/decoupage.js`, `parties/population.js`, `parties/codes-postaux.js`, `parties/urgences.js`, `parties/jours-feries.js`, `parties/sante.js`, `parties/pharmacies.js`, `parties/banques.js`, `parties/ecoles.js`, `parties/langues.js`, `parties/tribunaux.js`, `parties/enseignement-superieur.js` | les pages de chaque partie |
+| `parties/decoupage.js`, `parties/population.js`, `parties/codes-postaux.js`, `parties/urgences.js`, `parties/jours-feries.js`, `parties/sante.js`, `parties/pharmacies.js`, `parties/banques.js`, `parties/ecoles.js`, `parties/langues.js`, `parties/tribunaux.js`, `parties/enseignement-superieur.js`, `parties/ambassades.js` | les pages de chaque partie |
 | `data/` | les données de chaque partie (JSON, CSV) et les liens sûrs entre parties (`liens.json`) |
-| `docs/` | les PDF d'où viennent les données : lois de 2023, Journaux officiels (fêtes légales, langues nationales, Constitution), répertoire des localités RGPH5, annuaire de la BCEAO, documents de santé et décret n°2011-580 sur le ressort des juridictions |
+| `docs/` | les PDF d'où viennent les données : lois de 2023, Journaux officiels (fêtes légales, langues nationales, Constitution), répertoire des localités RGPH5, annuaire de la BCEAO, documents de santé et décret n°2011-580 sur le ressort des juridictions, Journal officiel n°08 de 2012 (postes diplomatiques et consulaires) |
 
 ## Ajouter une partie
 

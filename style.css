@@ -485,3 +485,11 @@ body.partie-es { --sec: var(--pin); --sec-pale: var(--pin-pale); }
   .menu-ouvert .menu-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid rgba(255,255,255,0.35); padding-top: 0.2rem; font-size: 1rem; }
   .menu-ouvert .menu-parties a { padding: 0.55rem 0.2rem; border-bottom: 1px solid rgba(255,255,255,0.2); }
 }
+
+/* ===== Ambassades (cuivre) ===== */
+:root { --cuivre: #7E3410; --cuivre-pale: #F6E6DB; } /* blanc sur cuivre : 8,8 */
+body.partie-am { --sec: var(--cuivre); --sec-pale: var(--cuivre-pale); }
+.cadre-partie.partie-am { background: var(--cuivre); }
+.titre-partie.partie-am { border-color: var(--cuivre); }
+.pastille-am { background: var(--cuivre-pale); }
+.partie-am .cadre .compte { text-align: left; line-height: 1.35; }
