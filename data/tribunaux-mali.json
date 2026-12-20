@@ -15,7 +15,7 @@
    "type": "CA",
    "type_nom": "Cour d'Appel",
    "article": "2",
-   "nom": "Cour d’Appel de Kaves",
+   "nom": "Cour d’Appel de Kayes",
    "ressort": [
     "Région de Kayes ;"
    ],
@@ -145,7 +145,7 @@
    "ressort": [
     "Communes de Kayes, Bangassi, Colimbiné, Diamou, Djélébou, Falémé, Fégui, Gory Gopéla, Gouméra, Guidi Makan Kery Kafo, Flawa Dembaya, Karakoro, Kéméné Tambo, Khouloum, Kouniakary, Koussané, Liberté Dembaya, Logo, Maréna-Diombougou, Marintoumania, Sadiola, Sahel, Samé Diongoma, Ségala, Séro Diamano, Somankidy, Sony, et Tafacirga;"
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves"
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes"
   },
   {
    "id": 14,
@@ -156,7 +156,7 @@
    "ressort": [
     "Communes de Bendougouba, Benkadi Founia, Bougaribaya, Djidjan, Gadougou I, Gadougou 2, Kassaro, Kita Nord, Boudofo, Kita Ouest, Badia, Kobri, Koulou, Madina, Kotouba, Makano, Namala Guimba, Saboula, Souransan-Tmoto, Sébékoro, Guemoukourouba, Didenko, Senko, Sirakoro, Tambaga, Kokofata, Kourouninkoto."
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves"
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes"
   },
   {
    "id": 15,
@@ -335,7 +335,7 @@
    "ressort": [
     "Communes de Baniere Kore, Diabigue, Diarra, Diaye Coura, Gavinané, Gogui, Guetema, Kadiaba Kadiel, Korera Kore, Nioro Tougoune Rangabe, Sandaré, Simbi, Yerere, Troungoumbé, Youri."
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves",
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes",
    "remarques": [
     6
    ]
@@ -349,7 +349,7 @@
    "ressort": [
     "Communes de Berna, Diagounté Camara, Dianguirde, Diema, Dieoure, Dioumara Koussata, Guedebine, Fassoudebe, Gomitradougou, Groumera, Lakamane, Lambidou, Madiga Sacko, Sansankide et Fatao."
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves"
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes"
   },
   {
    "id": 32,
@@ -360,7 +360,7 @@
    "ressort": [
     "Diafounou Gory, Diafounou Diongaga, Fanga, Gory, Guidime, Kremis, Kiran Kaniaga, Konsiga, Marekafo, Soumpou, Tringa, Toya."
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves"
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes"
   },
   {
    "id": 33,
@@ -371,7 +371,7 @@
    "ressort": [
     "Communes de Bafoulabé, Bamafélé, Diakon, Diokeli, Kontela, Koundian, Mahina, Sidibéla, Tomora, Niambia et Gounfan."
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves"
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes"
   },
   {
    "id": 34,
@@ -382,7 +382,7 @@
    "ressort": [
     "Communes de Baye, Dabia,Dialafara, Dombia, Falea, Faraba, Guenegore, Kassama, Kenieba, Kroukoto, Sagalo, Sitakily."
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves"
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes"
   },
   {
    "id": 35,
@@ -393,7 +393,7 @@
    "ressort": [
     "Communes de Toukoto, Séféto-Ouest, Séféto-Nord, Djougoun, Niantasso, Oualia, Diallan ."
    ],
-   "parquet_general": "Parquet Général de la Cour d’Appel de Kaves"
+   "parquet_general": "Parquet Général de la Cour d’Appel de Kayes"
   },
   {
    "id": 36,
@@ -1020,7 +1020,7 @@
  ],
  "parquets_generaux": [
   {
-   "nom": "Parquet Général de la Cour d’Appel de Kaves",
+   "nom": "Parquet Général de la Cour d’Appel de Kayes",
    "texte": [
     "Parquets des Tribunaux de Grande Instance de Kayes et Kita :",
     "Parquets des Tribunaux d’instance de Diéma, Nioro du Sahel, Yélimané, Bafoulabé, Kéniéba et Toukoto."
@@ -1073,7 +1073,7 @@
   "cour_admin_bamako": "La Cour administrative d’Appel de Bamako statue sur les appels dirigés contre les décisions rendues par les tribunaux administratifs du Mali en attendant l’effectivité des autres Cours administratives d’Appel."
  },
  "remarques": [
-  "Articles 2 et 10 : la Cour d’Appel de Kayes est écrite « Cour d’Appel de Kaves » ; son ressort est la « Région de Kayes ».",
+  "Articles 2 et 10 : le décret écrit « Cour d’Appel de Kaves », alors que son ressort est la « Région de Kayes ». Le site écrit « Kayes ».",
   "Article 2 : après la liste, la ligne « Cour d’Appel de Bamako : Région de Koulikoro et District de » est répétée en gras et coupée.",
   "Article 5 : le titre « Tribunal d’instance de Kimnarana » est suivi de « Communes de Kimparana, ... » ; les articles 7 et 10 écrivent « Kimparana ».",
   "Article 5 : il n'y a pas de Tribunal d'instance de Yanfolila, de Ménaka ni de Tenenkou, mais les articles 7 et 10 citent les Tribunaux d'instance de Yanfolila et de Ménaka, et l'article 7 « Téenkou », l'article 10 « Tenenkou ». Les communes de Ménaka sont dans le ressort du Tribunal d'instance d'Ansongo, celles de Tenenkou dans celui du Tribunal d'instance de Djenné.",
