@@ -493,3 +493,21 @@ body.partie-am { --sec: var(--cuivre); --sec-pale: var(--cuivre-pale); }
 .titre-partie.partie-am { border-color: var(--cuivre); }
 .pastille-am { background: var(--cuivre-pale); }
 .partie-am .cadre .compte { text-align: left; line-height: 1.35; }
+
+/* ===== Médias (bleu acier) ===== */
+:root { --acier: #145374; --acier-pale: #E0ECF3; } /* blanc sur acier : 8,3 */
+body.partie-md { --sec: var(--acier); --sec-pale: var(--acier-pale); }
+.cadre-partie.partie-md { background: var(--acier); }
+.titre-partie.partie-md { border-color: var(--acier); }
+.pastille-md { background: var(--acier-pale); }
+.partie-md .cadre .compte { text-align: left; line-height: 1.35; }
+table.tableau.texte td, table.tableau.texte th { text-align: left; }
+/* Téléphone : chaque ligne des listes de médias devient une petite fiche */
+@media (max-width: 40rem) {
+  table.tableau.texte thead { display: none; }
+  table.tableau.texte, table.tableau.texte tbody, table.tableau.texte tr, table.tableau.texte td { display: block; width: 100%; }
+  table.tableau.texte tr { border: 1px solid var(--trait); margin-bottom: 0.5rem; background: var(--blanc); }
+  table.tableau.texte td { border: none; border-bottom: 1px solid var(--trait); padding: 0.3rem 0.6rem; }
+  table.tableau.texte td:last-child { border-bottom: none; }
+  table.tableau.texte td::before { content: attr(data-titre) " : "; font-weight: 700; }
+}
