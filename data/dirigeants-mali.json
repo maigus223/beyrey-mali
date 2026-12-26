@@ -1,0 +1,527 @@
+{
+ "sources": {
+  "koulouba_liste": {
+   "titre": "Présidence de la République (koulouba.ml), « Les anciens Chefs d'État du Mali »",
+   "url": "https://koulouba.ml/la-presidence/histoire-symboles/les-anciens-presidents-de-la-republique/",
+   "note": "page lue par sa copie sur archive.org du 23 décembre 2026 (le site koulouba.ml ne s'ouvre pas)"
+  },
+  "koulouba_bio": {
+   "titre": "Présidence de la République (koulouba.ml), biographies des anciens Chefs d'État",
+   "url": "https://koulouba.ml/la-presidence/histoire-symboles/les-anciens-presidents-de-la-republique/",
+   "note": "pages lues par leur copie sur archive.org de 2024"
+  },
+  "primature_2019": {
+   "titre": "Primature (primature.gov.ml), « Anciens Premiers ministres »",
+   "url": "http://www.primature.gov.ml/index.php/la-primature/le-cabinet/presentation/130-primature-2015/contenu-du-site/10961-anciens-premiers-ministres",
+   "note": "page lue par sa copie sur archive.org du 6 janvier 2019 (le site primature.gov.ml ne s'ouvre plus)"
+  },
+  "primature_2026": {
+   "titre": "Primature (primature.ml), « Anciens Premiers Ministres »",
+   "url": "https://primature.ml/anciens-premiers-ministres/",
+   "note": "page en ligne, modifiée le 21 août 2026 ; elle donne les noms, sans dates"
+  },
+  "assemblee_2018": {
+   "titre": "Assemblée nationale (assemblee-nationale.ml), « Anciens présidents »",
+   "url": "http://assemblee-nationale.ml/anciens-presidents/",
+   "note": "page lue par sa copie sur archive.org du 5 mai 2018 (le site assemblee-nationale.ml bloque les visiteurs)"
+  },
+  "jo": {
+   "titre": "Journal officiel de la République du Mali (sgg-mali.ml)",
+   "url": "https://sgg-mali.ml/",
+   "note": "numéro et date de chaque décret, tels que le Journal officiel les écrit"
+  },
+  "jo_1960": {
+   "titre": "Journal officiel de la République soudanaise n°63 du 15 septembre 1960, page 749 (sgg-mali.ml)",
+   "url": "https://sgg-mali.ml/JO/1960/mali-jo-1960-63.pdf",
+   "note": "décrets de la Fédération du Mali des 3 et 5 août 1960, signés « Le Président du Gouvernement, Modibo KEITA »"
+  },
+  "constitution_1960": {
+   "titre": "Constitution de la République du Mali du 22 septembre 1960 (loi n°60-1), texte publié par le site Digithèque MJP",
+   "url": "https://mjp.univ-perp.fr/constit/ml1960-2.htm",
+   "note": "le Gouvernement de la République du Mali se compose du Président du Gouvernement ; pas de poste de Premier ministre"
+  },
+  "presse": {
+   "titre": "Presse",
+   "url": "",
+   "note": "aucun texte officiel trouvé en ligne pour cette date"
+  }
+ },
+ "presidents": [
+  {
+   "nom": "Modibo KEITA",
+   "titre": "Président de la République",
+   "periode": "1960 à 1968",
+   "fin_detail": "renversé par un coup d'État le 19 novembre 1968",
+   "naissance": "4 juin 1915 à Bamako",
+   "deces": "16 mai 1977 à Bamako, en détention",
+   "sources": [
+    "koulouba_liste",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Moussa TRAORE",
+   "titre": "Président du Comité Militaire de Libération Nationale, puis Président de la République à partir du 19 septembre 1969",
+   "periode": "1968 à 1991",
+   "debut_detail": "coup d'État du 19 novembre 1968",
+   "fin_detail": "renversé par un coup d'État le 26 mars 1991",
+   "naissance": "25 septembre 1936 à Sébétou (région de Kayes)",
+   "deces": "15 septembre 2020 à Bamako",
+   "sources": [
+    "koulouba_liste",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Alpha Oumar KONARE",
+   "titre": "Président de la République",
+   "periode": "1992 à 2002",
+   "naissance": "2 février 1946 à Kayes",
+   "sources": [
+    "koulouba_liste",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Amadou Toumani TOURE",
+   "titre": "Président de la République",
+   "periode": "2002 à 2012",
+   "debut_detail": "8 juin 2002",
+   "fin_detail": "renversé par un coup d'État le 22 mars 2012",
+   "naissance": "4 novembre 1948 à Mopti",
+   "deces": "10 novembre 2020 à Istanbul (Turquie)",
+   "note": "Sa biographie officielle dit aussi qu'en mars 1991, il participe au coup d'État contre Moussa Traoré. La liste officielle des Chefs d'État ne compte pas cette période à part.",
+   "sources": [
+    "koulouba_liste",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Dioncounda TRAORE",
+   "titre": "Président de la République par intérim",
+   "periode": "2012 à 2013",
+   "debut_detail": "12 avril 2012",
+   "fin_detail": "4 septembre 2013",
+   "naissance": "23 février 1942 à Kati",
+   "sources": [
+    "koulouba_liste",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Ibrahim Boubacar KEITA",
+   "titre": "Président de la République",
+   "periode": "2013 à 2020",
+   "debut_detail": "4 septembre 2013",
+   "fin_detail": "démission annoncée dans la nuit du 18 au 19 août 2020",
+   "naissance": "29 janvier 1945 à Koutiala",
+   "sources": [
+    "koulouba_liste",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Bah N'Daw",
+   "titre": "Président de la Transition, Chef de l'État",
+   "periode": "2020 à 2021",
+   "debut_detail": "désigné le 21 septembre 2020, investi le 25 septembre 2020",
+   "naissance": "23 août 1950 à San",
+   "sources": [
+    "koulouba_liste",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Assimi GOITA",
+   "titre": "Président de la Transition, Chef de l'État",
+   "periode": "depuis 2021",
+   "debut_detail": "déclaré Président de la Transition par la Cour constitutionnelle le 28 mai 2021",
+   "note": "La Loi n°2025-029 du 08 juillet 2025 portant révision de la Charte de la Transition (Journal officiel spécial n°08 du 11 juillet 2025) fixe la durée de ses fonctions à cinq ans renouvelables. En fonction ; il n'est pas dans la liste des anciens Chefs d'État.",
+   "presse": {
+    "titre": "Mali : Assimi Goïta devient officiellement le président de la transition (Financial Afrik), 29 mai 2021",
+    "url": "https://www.financialafrik.com/2021/05/29/mali-assimi-goita-devient-officiellement-le-president-de-la-transition/"
+   },
+   "sources": [
+    "jo",
+    "presse"
+   ],
+   "actuel": true
+  }
+ ],
+ "premiers_ministres": [
+  {
+   "nom": "Modibo Keïta",
+   "debut": "20 juin 1960",
+   "fin": "1965",
+   "parti": "US-RDA",
+   "sources": [
+    "primature_2019",
+    "jo_1960",
+    "constitution_1960"
+   ],
+   "titre": "Président du Gouvernement",
+   "note": "De juin à août 1960, il est Président du Gouvernement de la Fédération du Mali (Journal officiel n°63 du 15 septembre 1960, page 749). Après le retrait du Sénégal, la République du Mali proclame son indépendance le 22 septembre 1960 ; sa Constitution compose le Gouvernement autour du Président du Gouvernement et ne prévoit pas de Premier ministre. Modibo KEITA dirige le pays sans Premier ministre jusqu'au 19 novembre 1968. La Primature, elle, le compte comme Premier ministre de 1960 à 1965. C'est le même Modibo KEITA que le Président de la République de 1960 à 1968 (voir Chefs d'État)."
+  },
+  {
+   "nom": "Yoro Diakité",
+   "debut": "19 novembre 1968",
+   "fin": "18 septembre 1969",
+   "parti": "Militaire",
+   "sources": [
+    "primature_2019"
+   ]
+  },
+  {
+   "nom": "Mamadou Dembélé",
+   "debut": "6 juin 1986",
+   "fin": "6 juin 1988",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019"
+   ]
+  },
+  {
+   "nom": "Soumana Sako",
+   "debut": "2 avril 1991",
+   "fin": "9 juin 1992",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Soumana SACKO"
+  },
+  {
+   "nom": "Younoussi Touré",
+   "debut": "8 juin 1992",
+   "fin": "avril 1993",
+   "parti": "Adéma-PASJ",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Younissi TOURE"
+  },
+  {
+   "nom": "Abdoulaye Sékou Sow",
+   "debut": "avril 1993",
+   "fin": "2 février 1994",
+   "parti": "Adéma-PASJ",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Ahmed Sékou SOW"
+  },
+  {
+   "nom": "Ibrahim Boubacar Keïta",
+   "debut": "4 février 1994",
+   "fin": "14 février 2000",
+   "parti": "Adéma-PASJ",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Ibrahim B KEITA"
+  },
+  {
+   "nom": "Mandé Sidibé",
+   "debut": "21 février 2000",
+   "fin": "18 mars 2002",
+   "parti": "Adéma-PASJ",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Mandé SIDIBE"
+  },
+  {
+   "nom": "Modibo Keïta",
+   "debut": "18 mars 2002",
+   "fin": "9 juin 2002",
+   "parti": "Adéma-PASJ",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Modibo KEITA",
+   "homonyme": true,
+   "note": "Homonyme : ce n'est pas Modibo KEITA, Président de 1960 à 1968, décédé en 1977. C'est le même Modibo Keïta que le Premier ministre de 2015."
+  },
+  {
+   "nom": "Ahmed Mohamed ag Hamani",
+   "debut": "9 juin 2002",
+   "fin": "30 avril 2004",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Ahmed Mohamed ag HAMANI"
+  },
+  {
+   "nom": "Ousmane Issoufi Maïga",
+   "debut": "30 avril 2004",
+   "fin": "27 septembre 2007",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Ousmane Issoufi MAIGA"
+  },
+  {
+   "nom": "Modibo Sidibé",
+   "debut": "28 septembre 2007",
+   "fin": "3 avril 2011",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Modibo SIDIBE"
+  },
+  {
+   "nom": "Cissé Mariam Kaïdama Sidibé",
+   "debut": "3 avril 2011",
+   "fin": "22 mars 2012",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Cissé Mariam Kaïdama SIDIBE"
+  },
+  {
+   "nom": "Modibo Diarra",
+   "debut": "17 avril 2012",
+   "fin": "11 décembre 2012",
+   "parti": "RPDM",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Cheick Modibo DIARRA"
+  },
+  {
+   "nom": "Diango Cissoko",
+   "debut": "11 décembre 2012",
+   "fin": "5 septembre 2013",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Django SISSOKO"
+  },
+  {
+   "nom": "Oumar Tatam Ly",
+   "debut": "5 septembre 2013",
+   "fin": "5 avril 2014",
+   "parti": "Indépendant",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Tatam LY"
+  },
+  {
+   "nom": "Moussa Mara",
+   "debut": "5 avril 2014",
+   "fin": "9 janvier 2015",
+   "parti": "YELEMA",
+   "sources": [
+    "primature_2019",
+    "primature_2026"
+   ],
+   "nom_primature_2026": "Moussa MARA"
+  },
+  {
+   "nom": "Modibo Keïta",
+   "debut": "9 janvier 2015",
+   "fin": "En fonction (en 2019)",
+   "parti": "Adéma-PASJ",
+   "sources": [
+    "primature_2019",
+    "primature_2026",
+    "jo"
+   ],
+   "nom_primature_2026": "Modibo KEITA",
+   "decret": "Décret n°2015-0003/P-RM du 08 janvier 2015 portant nomination du Premier ministre",
+   "note": "Homonyme : ce n'est pas Modibo KEITA, Président de 1960 à 1968, décédé en 1977. C'est le même Modibo Keïta que le Premier ministre de 2002. La page de la Primature de 2019 écrit « 9 janvier 2015 » ; le décret de nomination est daté du 08 janvier 2015.",
+   "homonyme": true
+  },
+  {
+   "nom": "Abdoulaye Idrissa MAIGA",
+   "nom_primature_2026": "Abdoulaye Idrissa MAIGA",
+   "decret": "Décret n°2017-0315/P-RM du 08 avril 2017 portant nomination du Premier ministre",
+   "sources": [
+    "jo",
+    "primature_2026"
+   ]
+  },
+  {
+   "nom": "Soumeylou Boubèye MAIGA",
+   "nom_primature_2026": "Soumeylou Boubeye MAIGA",
+   "decret": "Décret n°2017-1033/P-RM du 30 décembre 2017 portant nomination du Premier ministre ; puis Décret n°2018-0711/P-RM du 04 septembre 2018 portant nomination du Premier ministre",
+   "sources": [
+    "jo",
+    "primature_2026"
+   ]
+  },
+  {
+   "nom": "Boubou CISSE",
+   "nom_primature_2026": "Boubou CISSE",
+   "decret": "Décret n°2019-0317/P-RM du 22 avril 2019 portant nomination du Premier ministre",
+   "sources": [
+    "jo",
+    "primature_2026"
+   ]
+  },
+  {
+   "nom": "Moctar OUANE",
+   "nom_primature_2026": "Moctar OUANE",
+   "decret": "Décret n°2020-0068/PT-RM du 27 septembre 2020 portant nomination du Premier ministre",
+   "sources": [
+    "jo",
+    "primature_2026"
+   ]
+  },
+  {
+   "nom": "Choguel Kokalla MAIGA",
+   "nom_primature_2026": "Choguel K MAIGA",
+   "decret": "Décret n°2021-0361/PT-RM du 07 juin 2021 portant nomination du Premier ministre",
+   "sources": [
+    "jo",
+    "primature_2026"
+   ]
+  },
+  {
+   "nom": "Abdoulaye MAIGA",
+   "titre": "Premier ministre par intérim",
+   "decret": "Décret n°2022-0485/PT-RM du 21 août 2022 désignant l'intérimaire du Premier ministre",
+   "sources": [
+    "jo"
+   ]
+  },
+  {
+   "nom": "Abdoulaye MAIGA",
+   "decret": "Décret n°2024-0657/PT-RM du 21 novembre 2024 portant nomination du Premier ministre",
+   "note": "En fonction ; il n'est pas dans la liste des anciens Premiers ministres.",
+   "sources": [
+    "jo"
+   ],
+   "actuel": true
+  }
+ ],
+ "assemblee": [
+  {
+   "nom": "Mahamane Alassane HAIDARA",
+   "periode": "Législature 1961-1967",
+   "sources": [
+    "assemblee_2018"
+   ]
+  },
+  {
+   "nom": "Mady SANGARE",
+   "periode": "Législature 1979-1985",
+   "sources": [
+    "assemblee_2018"
+   ]
+  },
+  {
+   "nom": "Sidiki DIARRA",
+   "periode": "Législature 1985-1991",
+   "sources": [
+    "assemblee_2018"
+   ]
+  },
+  {
+   "nom": "Aly Nouhoum DIALLO",
+   "periode": "Législature 1992-2002",
+   "sources": [
+    "assemblee_2018"
+   ]
+  },
+  {
+   "nom": "Ibrahim Boubacar KEITA",
+   "periode": "Législature 2002-2007",
+   "sources": [
+    "assemblee_2018"
+   ]
+  },
+  {
+   "nom": "Dioncounda TRAORE",
+   "periode": "Législature 2007-2012",
+   "note": "Sa biographie à la Présidence dit qu'il est élu Président de l'Assemblée nationale le 3 septembre 2007.",
+   "sources": [
+    "assemblee_2018",
+    "koulouba_bio"
+   ]
+  },
+  {
+   "nom": "Younoussi TOURE",
+   "titre": "Président par intérim",
+   "periode": "Législature 2012-2013",
+   "sources": [
+    "assemblee_2018"
+   ]
+  },
+  {
+   "nom": "Issaka SIDIBE",
+   "periode": "élu le 22 janvier 2014",
+   "presse": {
+    "titre": "Mali lawmakers choose leader from ruling party (AP), 22 janvier 2014",
+    "url": "https://www.washingtonexaminer.com/news/921846/mali-lawmakers-choose-leader-from-ruling-party/"
+   },
+   "sources": [
+    "presse"
+   ]
+  },
+  {
+   "nom": "Moussa TIMBINE",
+   "periode": "élu le 11 mai 2020",
+   "note": "L'Assemblée nationale est dissoute après la démission du Président Ibrahim Boubacar Keïta, annoncée dans la nuit du 18 au 19 août 2020 (biographie à la Présidence).",
+   "presse": {
+    "titre": "Mali: Moussa Timbiné bat Moussa Mara à la présidence de l'Assemblée Nationale du Mali (Financial Afrik), 11 mai 2020",
+    "url": "https://www.financialafrik.com/2020/05/11/mali-moussa-timbine-bat-moussa-mara-a-la-presidence-de-lassemblee-nationale-du-mali"
+   },
+   "sources": [
+    "presse",
+    "koulouba_bio"
+   ]
+  }
+ ],
+ "cnt": [
+  {
+   "nom": "Malick DIAW",
+   "titre": "Président du Conseil National de Transition (CNT)",
+   "periode": "élu le 5 décembre 2020",
+   "note": "Le CNT tient lieu d'organe législatif pendant la Transition. En fonction.",
+   "presse": {
+    "titre": "Mali: le colonel Malick Diaw élu président du Conseil national de la Transition (Financial Afrik), 5 décembre 2020",
+    "url": "https://www.financialafrik.com/2020/12/05/mali-le-colonel-malick-diaw-elu-president-du-conseil-national-de-la-transition/"
+   },
+   "sources": [
+    "presse"
+   ],
+   "actuel": true
+  }
+ ],
+ "postes_abolis_remarque": "Selon la Constitution de 1960, il n'y a pas de poste de Premier ministre dès le 22 septembre 1960.",
+ "postes_abolis": [
+  {
+   "de": "1965",
+   "a": "19 novembre 1968"
+  },
+  {
+   "de": "18 septembre 1969",
+   "a": "6 juin 1986"
+  },
+  {
+   "de": "6 juin 1988",
+   "a": "2 avril 1991"
+  }
+ ],
+ "releve": "26 décembre 2026"
+}
