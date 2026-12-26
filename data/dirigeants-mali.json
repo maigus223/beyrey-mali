@@ -115,9 +115,15 @@
    "debut_detail": "4 septembre 2013",
    "fin_detail": "démission annoncée dans la nuit du 18 au 19 août 2020",
    "naissance": "29 janvier 1945 à Koutiala",
+   "deces": "16 janvier 2022 à Bamako, à son domicile",
+   "presse": {
+    "titre": "Mali : décès de l'ex-président Ibrahim Boubacar Keïta (Financial Afrik), 16 janvier 2022",
+    "url": "https://www.financialafrik.com/2022/01/16/mali-deces-de-lex-president-ibrahim-boubacar-keita/"
+   },
    "sources": [
     "koulouba_liste",
-    "koulouba_bio"
+    "koulouba_bio",
+    "presse"
    ]
   },
   {

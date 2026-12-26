@@ -20,7 +20,7 @@ Site navigable (PWA, utilisable sans connexion) qui rassemble des données publi
 | **Enseignement supérieur** | universités publiques, grandes écoles et instituts publics, établissements privés avec leur lieu et leurs actes de création et d'ouverture | DGESRS (Ministère de l'Enseignement Supérieur), site relevé le 20 décembre 2026 |
 | **Ambassades** | les postes diplomatiques et consulaires du Mali à l'étranger, avec les pays et les organisations internationales que couvre chacun | décret n°2012-070/P-RM du 2 février 2012, Journal officiel n°08 du 24 février 2012 ; modification : décret n°2012-477/P-RM du 20 août 2012 |
 | **Médias** | les radios, télévisions et distributeurs autorisés, et les autorisations de juillet 2025 | Haute Autorité de la Communication (HAC) : répertoires des médias (relevés le 26 décembre 2026) et décision n°2025-0102/P-HAC du 3 juillet 2025 |
-| **Dirigeants** | les Chefs d'État, Premiers ministres et présidents de l'Assemblée nationale (puis du CNT) depuis 1960 | pages officielles de la Présidence, de la Primature et de l'Assemblée nationale, Journal officiel ; quatre dates venant de la presse, signalées |
+| **Dirigeants** | les Chefs d'État, Premiers ministres et présidents de l'Assemblée nationale (puis du CNT) depuis 1960 | pages officielles de la Présidence, de la Primature et de l'Assemblée nationale, Journal officiel ; cinq dates venant de la presse, signalées |
 
 Sur la fiche d'une localité, les informations des autres parties s'affichent seulement quand le lien est sûr. Une seule recherche cherche dans toutes les parties.
 

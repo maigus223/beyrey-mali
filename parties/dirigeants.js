@@ -88,7 +88,7 @@
         return '<li>' + (S[k].url ? lien(esc(S[k].url), esc(S[k].titre)) : esc(S[k].titre)) + ' : ' + esc(S[k].note) + '.</li>';
       }).join("") + '</ul><h2>Ce qui a été fait</h2><ul>' +
         '<li>Les noms, titres et dates sont recopiés tels que chaque source les écrit ; les différences entre sources sont gardées et affichées.</li>' +
-        '<li>Quatre dates n\'ont pas de texte officiel en ligne : l\'élection d\'Issaka Sidibé (2014), celle de Moussa Timbiné (2020), celle de Malick Diaw à la tête du CNT (2020) et la décision de la Cour constitutionnelle du 28 mai 2021. Elles viennent de la presse, nommée sur chaque fiche.</li>' +
+        '<li>Cinq dates n\'ont pas de texte officiel en ligne : l\'élection d\'Issaka Sidibé (2014), celle de Moussa Timbiné (2020), celle de Malick Diaw à la tête du CNT (2020), la décision de la Cour constitutionnelle du 28 mai 2021 et le décès d\'Ibrahim Boubacar Keïta (16 janvier 2022). Elles viennent de la presse, nommée sur chaque fiche.</li>' +
         '<li>Les sites koulouba.ml, primature.gov.ml et assemblee-nationale.ml ne s\'ouvrent pas ou bloquent les visiteurs : leurs pages officielles ont été lues par leurs copies sur archive.org.</li>' +
         '<li>Le site ne donne pas d\'avis et ne qualifie pas les périodes : il recopie ce que disent les sources.</li></ul>';
     },
