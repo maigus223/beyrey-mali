@@ -527,3 +527,10 @@ li.dg-fiche p { margin: 0.3rem 0; }
 .dg-num { flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: var(--sec); color: var(--blanc); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
 .dg-encours { font-size: 0.8rem; background: var(--sec-pale); padding: 0.1rem 0.4rem; border-radius: 4px; font-weight: 700; }
 p.dg-src { font-size: 0.85rem; }
+
+/* ===== ONG, associations et fondations (émeraude) ===== */
+:root { --emeraude: #00573A; --emeraude-pale: #E0F2EA; } /* blanc sur émeraude : 8,7 */
+body.partie-og { --sec: var(--emeraude); --sec-pale: var(--emeraude-pale); }
+.cadre-partie.partie-og { background: var(--emeraude); }
+.titre-partie.partie-og { border-color: var(--emeraude); }
+.pastille-og { background: var(--emeraude-pale); }
