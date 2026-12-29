@@ -591,3 +591,17 @@ body.domaine-societe { --sec: var(--dom-societe); --sec-pale: var(--dom-societe-
 .menu-parties a.menu-domaine { padding: 0.05rem 0.45rem; border: 1px solid rgba(255,255,255,0.7); border-radius: 4px; }
 .menu-parties a.menu-domaine::after { content: ""; }
 @media (max-width: 40rem) { .menu-ouvert .menu-groupe a.menu-domaine { justify-self: start; margin: 0.25rem 0 0.1rem; padding: 0.15rem 0.5rem; border: 1px solid rgba(255,255,255,0.7); } }
+
+/* ===== Cases des sous-sections : teinte pâle de la partie et bande de couleur à gauche ===== */
+.cadre { background: var(--sec-pale); border-color: var(--trait); border-left: 6px solid var(--sec); }
+a.cadre:hover { background: var(--blanc); border-color: var(--sec); }
+/* Sites officiels : une couleur par groupe (texte foncé sur fond pâle : 9,0 - 9,2 - 8,7 - 11,5) */
+.so-cat-institution { --cat: #1F3A6E; --cat-pale: #E2E8F4; }
+.so-cat-ministere { --cat: #2F4600; --cat-pale: #EEF2DC; }
+.so-cat-autorites { --cat: #5E2A5C; --cat-pale: #F1E3F0; }
+.so-cat-autres { --cat: #33291F; --cat-pale: #EDE6DC; }
+.cadre[class*="so-cat-"] { background: var(--cat-pale); border-left-color: var(--cat); }
+.cadre[class*="so-cat-"] .titre { color: var(--cat); }
+a.cadre[class*="so-cat-"]:hover { background: var(--blanc); border-color: var(--cat); }
+.cadre[class*="so-cat-"] .compte { text-align: left; }
+h2.so-titre-cat { border-left: 6px solid var(--cat); padding-left: 0.5rem; }

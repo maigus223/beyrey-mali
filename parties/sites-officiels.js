@@ -35,6 +35,7 @@
     var src = S[r.source] ? sourceLien(r.source) : (r.url ? lien(esc(r.url), esc(court(r.url))) : "site du service");
     return '<p class="so-ratt">Rattachement : ' + esc(r.texte) + ' <span class="long">(source : ' + src + ')</span></p>';
   }
+  function services(g) { return g.services.length ? pluriel(g.services.length, "service avec site", "services avec site") : "aucun service avec site"; }
   function compte(g) {
     var p = [];
     if (g.site.etat) p.push("site : " + etatTexte(g.site));
@@ -53,9 +54,9 @@
       '<li>' + badge("non_trouve") + ' aucun site trouvé, ou adresse morte ou douteuse (' + c.non_trouves + ')</li></ul>';
     CAT.forEach(function (t) {
       var l = D.groupes.filter(function (g) { return g.categorie === t[0]; });
-      h += '<h2>' + esc(t[1]) + (l.length > 1 ? ' (' + l.length + ')' : '') + '</h2>' + (t[2] ? '<p class="aide">' + esc(t[2]) + '</p>' : '') + '<ul class="grille">';
+      h += '<h2 class="so-titre-cat so-cat-' + t[0] + '">' + esc(t[1]) + (l.length > 1 ? ' (' + l.length + ')' : '') + '</h2>' + (t[2] ? '<p class="aide">' + esc(t[2]) + '</p>' : '') + '<ul class="grille">';
       l.forEach(function (g) {
-        h += '<li><a class="cadre" href="#/so/g/' + g.id + '"><span class="titre">' + esc(g.nom) + '</span><span class="bas"><span class="compte">' + esc(compte(g)) + '</span></span></a></li>';
+        h += '<li><a class="cadre so-cat-' + g.categorie + '" href="#/so/g/' + g.id + '"><span class="titre">' + esc(g.nom) + '</span><span class="bas"><span class="compte">' + (g.site.etat ? badge(g.site) + ' ' : '') + esc(services(g)) + '</span></span></a></li>';
       });
       h += '</ul>';
     });
