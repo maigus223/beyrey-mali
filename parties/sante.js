@@ -121,7 +121,7 @@
   }
 
   P = {
-    id: "s", nom: "Structures de santé", court: "Santé",
+    id: "s", domaine: "sante", menu: "Santé", nom: "Structures de santé", court: "Santé",
     bandeau: "annuaire publié par le Ministère de la Santé et du Développement Social, relevé le " + D.source.releve + ".",
     resume: "Hôpitaux, cliniques, centres de santé et services du Ministère, région par région : adresse, téléphone, urgences. Les pharmacies ont leur propre partie.",
     sourceCourte: "Ministère de la Santé, annuaire sanitaire",

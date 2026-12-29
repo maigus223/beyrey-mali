@@ -26,10 +26,25 @@
   Site.de = function (nom) { return /^[AEIOUYÀÂÉÈÊÎÏÔÛ]/i.test(nom) ? "d'" + nom : "de " + nom; };
 
   Site.ajouter = function (partie) { Site.parties.push(partie); };
+
+  /* Les domaines : chaque partie dit le sien (domaine: "...") dans son fichier ; l'accueil,
+     les pages de domaine et le menu se rangent tout seuls. Un domaine inconnu va dans « Autres ». */
+  Site.DOMAINES = [
+    { id: "territoire", nom: "Territoire et population" },
+    { id: "sante", nom: "Santé et secours" },
+    { id: "etat", nom: "État et institutions" },
+    { id: "education", nom: "Éducation" },
+    { id: "societe", nom: "Économie et société" }
+  ];
+  var AUTRES = { id: "autres", nom: "Autres" };
+  Site.domaineDe = function (p) { return Site.DOMAINES.filter(function (d) { return d.id === p.domaine; })[0] || AUTRES; };
+  Site.partiesDu = function (d) { return Site.parties.filter(function (p) { return Site.domaineDe(p) === d; }); };
+  function domainesUtiles() { return Site.DOMAINES.concat([AUTRES]).filter(function (d) { return Site.partiesDu(d).length; }); }
   Site.partie = function (id) { return Site.parties.filter(function (p) { return p.id === id; })[0]; };
 
   Site.ariane = function (partie, parts) {
     var h = '<nav class="ariane" aria-label="Vous êtes ici">' + Site.lien("#/", "Accueil");
+    if (partie) { var d = Site.domaineDe(partie); h += '<span class="sep" aria-hidden="true">›</span>' + Site.lien("#/domaine/" + d.id, d.nom); }
     if (partie) h += '<span class="sep" aria-hidden="true">›</span>' + (parts.length ? Site.lien("#/" + partie.id + "/", partie.nom) : partie.nom);
     parts.forEach(function (p) {
       h += '<span class="sep" aria-hidden="true">›</span>' + (p[1] ? Site.lien(p[1], Site.esc(p[0])) : Site.esc(p[0]));
@@ -101,16 +116,38 @@
   };
 
   /* ---------- pages communes ---------- */
+  function cadrePartie(p) {
+    return '<li><a class="cadre-partie partie-' + p.id + '" href="#/' + p.id + '/"><span class="nom-partie">' + p.nom + '</span>' +
+      '<span class="resume">' + p.resume + '</span><span class="source-partie">' + p.sourceCourte + '</span></a></li>';
+  }
   function accueil() {
     var h = '<div class="tete"><h1>Beyrey - le Mali en données</h1>' +
       '<p class="chiffres"><span>Beyrey veut dire « connaissance, savoir » en songhay. Des données publiques sur le Mali, chacune avec sa source.</span></p></div>' +
-      '<ul class="grille parties">';
-    Site.parties.forEach(function (p) {
-      h += '<li><a class="cadre-partie partie-' + p.id + '" href="#/' + p.id + '/"><span class="nom-partie">' + p.nom + '</span>' +
-        '<span class="resume">' + p.resume + '</span><span class="source-partie">' + p.sourceCourte + '</span></a></li>';
+      '<p class="aide">Choisissez un domaine, puis une partie.</p><ul class="grille domaines">';
+    domainesUtiles().forEach(function (d) {
+      var l = Site.partiesDu(d);
+      h += '<li><a class="cadre-domaine" href="#/domaine/' + d.id + '"><span class="nom-domaine">' + d.nom + '</span>' +
+        '<span class="liste-domaine">' + l.map(function (p) { return p.menu || p.nom; }).join(" - ") + '</span>' +
+        '<span class="compte-domaine">' + Site.pluriel(l.length, "partie", "parties") + '</span></a></li>';
     });
     h += '</ul><p class="aide">Utilisez la recherche en haut : elle cherche dans toutes les parties à la fois.</p>';
     Site.montrer(null, h);
+  }
+  function pageDomaine(id) {
+    var d = domainesUtiles().filter(function (x) { return x.id === id; })[0];
+    if (!d) return introuvable();
+    var l = Site.partiesDu(d), h = Site.ariane(null, [[d.nom]]) + '<h1>' + d.nom + '</h1><p class="aide">' + Site.pluriel(l.length, "partie", "parties") + '.</p><ul class="grille parties">';
+    l.forEach(function (p) { h += cadrePartie(p); });
+    Site.montrer(null, h + '</ul>', d.nom);
+  }
+  // Menu du haut (et menu à trois traits) : les parties rangées sous leur domaine
+  function menu() {
+    var n = document.getElementById("menu-parties");
+    if (!n) return;
+    n.innerHTML = domainesUtiles().map(function (d) {
+      return '<div class="menu-groupe"><a class="menu-domaine" href="#/domaine/' + d.id + '">' + d.nom + '</a>' +
+        Site.partiesDu(d).map(function (p) { return '<a href="#/' + p.id + '/">' + (p.menu || p.nom) + '</a>'; }).join("") + '</div>';
+    }).join("");
   }
 
   function pageSource() {
@@ -180,6 +217,7 @@
     if (m[0] === "") return accueil();
     if (m[0] === "source") return pageSource();
     if (m[0] === "telecharger") return pageTelecharger();
+    if (m[0] === "domaine") return pageDomaine(m[1]);
     if (m[0] === "chercher") { champ.value = m[1] || ""; return chercher(champ.value); }
     var p = Site.partie(m[0]);
     if (!p) return introuvable();
@@ -210,6 +248,7 @@
   }
   Site.demarrer = function () {
     piedDroite();
+    menu();
     menuTelephone();
     vue = document.getElementById("vue");
     champ = document.getElementById("q");

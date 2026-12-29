@@ -534,3 +534,42 @@ body.partie-og { --sec: var(--emeraude); --sec-pale: var(--emeraude-pale); }
 .cadre-partie.partie-og { background: var(--emeraude); }
 .titre-partie.partie-og { border-color: var(--emeraude); }
 .pastille-og { background: var(--emeraude-pale); }
+
+/* ===== Sites officiels de l'État (feuille) ===== */
+:root { --feuille: #3D5A00; --feuille-pale: #EEF2DC; } /* blanc sur feuille : 7,9 */
+body.partie-so { --sec: var(--feuille); --sec-pale: var(--feuille-pale); }
+.cadre-partie.partie-so { background: var(--feuille); }
+.titre-partie.partie-so { border-color: var(--feuille); }
+.pastille-so { background: var(--feuille-pale); }
+.partie-so .cadre .compte { text-align: left; line-height: 1.35; }
+.so-etat { display: inline-block; font-size: 0.8rem; font-weight: 700; border: 1px solid var(--encre); border-radius: 4px; padding: 0 0.4rem; margin-right: 0.3rem; vertical-align: 0.1em; }
+.so-verifie { background: #DDF2D8; }     /* noir dessus : 18,0 */
+.so-non_verifie { background: #FFF1C2; } /* noir dessus : 18,6 */
+.so-panne { background: #FCE2C8; }       /* noir dessus : 16,9 */
+.so-non_trouve { background: #F6E3DF; }  /* noir dessus : 17,0 */
+.so-adresse { font-family: ui-monospace, monospace; font-size: 0.95rem; }
+ul.so-legende { list-style: none; padding: 0; margin: 0.5rem 0 1rem; }
+ul.so-legende li { margin-bottom: 0.3rem; }
+ul.so-services { list-style: none; padding: 0; margin: 0.5rem 0 1rem; max-width: 52rem; }
+li.so-service, div.so-site { background: var(--blanc); border: 1px solid var(--trait); border-left: 5px solid var(--sec); padding: 0.6rem 0.9rem; margin-bottom: 0.6rem; max-width: 52rem; }
+li.so-service h3 { margin: 0 0 0.3rem; font-size: 1.1rem; }
+li.so-service p, div.so-site p { margin: 0.25rem 0; overflow-wrap: anywhere; }
+p.so-constat, p.so-ratt { font-size: 0.9rem; }
+
+/* ===== Domaines : accueil, pages de domaine et menu ===== */
+.grille.domaines { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 0.75rem; }
+.cadre-domaine { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 0.9rem 1rem; border: 1px solid var(--trait); border-left: 6px solid var(--vert); border-radius: 0; background: var(--blanc); color: var(--encre); text-decoration: none; }
+.cadre-domaine .nom-domaine { font-size: 1.3rem; font-weight: 700; }
+.cadre-domaine .liste-domaine { font-size: 0.97rem; line-height: 1.4; }
+.cadre-domaine .compte-domaine { font-size: 0.85rem; margin-top: auto; }
+.cadre-domaine:hover .nom-domaine, .cadre-domaine:focus .nom-domaine { text-decoration: underline; }
+.menu-parties { gap: 0.2rem 1.1rem; }
+.menu-groupe { display: flex; flex-wrap: wrap; gap: 0.1rem 0.55rem; align-items: baseline; }
+.menu-parties a.menu-domaine { font-weight: 700; text-decoration: none; }
+.menu-parties a.menu-domaine::after { content: " :"; }
+@media (max-width: 40rem) {
+  .menu-ouvert .menu-parties { display: block; }
+  .menu-ouvert .menu-groupe { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid rgba(255,255,255,0.35); padding: 0.2rem 0 0.3rem; }
+  .menu-ouvert .menu-groupe a.menu-domaine { grid-column: 1 / -1; border-bottom: 0; padding-bottom: 0.1rem; }
+  .menu-ouvert .menu-parties a.menu-domaine::after { content: ""; }
+}

@@ -65,7 +65,7 @@
   }
 
   P = {
-    id: "es", nom: "Enseignement supérieur", court: "Sup.",
+    id: "es", domaine: "education", menu: "Universités", nom: "Enseignement supérieur", court: "Sup.",
     bandeau: "universités, grandes écoles et établissements privés, liste de la DGESRS.",
     resume: "Les universités publiques, les grandes écoles et les établissements privés d'enseignement supérieur du Mali.",
     sourceCourte: "DGESRS, décembre 2026",

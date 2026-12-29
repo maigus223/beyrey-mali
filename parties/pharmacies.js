@@ -147,7 +147,7 @@
   }
 
   P = {
-    id: "ph", nom: "Pharmacies", court: "Pharmacie",
+    id: "ph", domaine: "sante", menu: "Pharmacies", nom: "Pharmacies", court: "Pharmacie",
     bandeau: "pharmacies du Ministère de la Santé et lieux de la carte OpenStreetMap, relevés le " + O.source.releve + ".",
     resume: "Pharmacies, dépôts de médicaments, pharmacopées et pharmacies vétérinaires, par région, cercle et commune.",
     sourceCourte: "Ministère de la Santé et OpenStreetMap",

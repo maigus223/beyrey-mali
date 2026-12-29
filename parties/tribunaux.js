@@ -106,7 +106,7 @@
   }
 
   P = {
-    id: "tr", nom: "Tribunaux", court: "Tribunal",
+    id: "tr", domaine: "etat", menu: "Tribunaux", nom: "Tribunaux", court: "Tribunal",
     bandeau: "cours et tribunaux du Mali et leur ressort, décret n°2011-580/P-RM (version de 2019).",
     resume: "Les cours d'appel et les tribunaux du Mali, et les communes que couvre chacun.",
     sourceCourte: "SGG, décret n°2011-580",

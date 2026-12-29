@@ -134,7 +134,7 @@
   }
 
   P = {
-    id: "bq", nom: "Banques", court: "Banque",
+    id: "bq", domaine: "societe", menu: "Banques", nom: "Banques", court: "Banque",
     bandeau: "banques et établissements financiers agréés par la BCEAO, annuaire BCEAO 2025.",
     resume: "La BCEAO, les banques et les établissements financiers du Mali : siège, agences, téléphones, horaires.",
     sourceCourte: "BCEAO, annuaire 2025",

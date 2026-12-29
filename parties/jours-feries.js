@@ -27,7 +27,7 @@
   }
 
   P = {
-    id: "jf", nom: "Jours fériés", court: "Jour férié",
+    id: "jf", domaine: "etat", menu: "Jours fériés", nom: "Jours fériés", court: "Jour férié",
     bandeau: "fêtes légales fixées par la loi n°05-040 du 22 juillet 2005.",
     resume: "Les 11 fêtes légales du Mali : 7 à date fixe et 4 dont la date change chaque année.",
     sourceCourte: "Loi n°05-040 du 22 juillet 2005",

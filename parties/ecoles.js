@@ -54,7 +54,7 @@
   }
 
   P = {
-    id: "ec", nom: "Écoles", court: "Écoles",
+    id: "ec", domaine: "education", menu: "Écoles", nom: "Écoles", court: "Écoles",
     bandeau: "nombre d'écoles par académie, portail du Ministère de l'Éducation nationale, relevé le " + D.source.releve + ".",
     resume: "Nombre d'écoles dans chaque académie d'enseignement : préscolaire, fondamental, secondaire ; public, privé, communautaire.",
     sourceCourte: "Ministère de l'Éducation nationale",

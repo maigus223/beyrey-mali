@@ -1,0 +1,1689 @@
+{
+ "releve": "29 décembre 2026",
+ "sources": {
+  "dec62": {
+   "titre": "Décret n°2026-0062/PT-RM du 12 février 2026 portant nomination des membres du Gouvernement, Journal officiel spécial n°01 du 12 février 2026",
+   "url": "https://sgg-mali.ml/JO/2026/mali-jo-2026-01-sp.pdf"
+  },
+  "dec255": {
+   "titre": "Décrets n°2026-0254/PT-RM et n°2026-0255/PT-RM du 4 mai 2026 (fonctions de ministre de la Défense ; modification du décret n°2026-0062), Journal officiel spécial n°04 du 4 mai 2026",
+   "url": "https://sgg-mali.ml/JO/2026/mali-jo-2026-04-sp.pdf"
+  },
+  "dec469": {
+   "titre": "Décret n°2026-0469/PM-RM du 4 août 2026 portant répartition des services publics entre la Primature et les départements ministériels, Journal officiel n°19 de 2026",
+   "url": "https://sgg-mali.ml/JO/2026/mali-jo-2026-19.pdf"
+  },
+  "const": {
+   "titre": "Constitution du 22 juillet 2023, article 36, Journal officiel n°20 du 4 août 2023",
+   "url": "https://sgg-mali.ml/JO/2023/mali-jo-2023-20.pdf"
+  },
+  "loi2022": {
+   "titre": "Loi n°2022-019 du 24 juin 2022 portant loi électorale, article 3, Journal officiel n°18 de 2022",
+   "url": "https://sgg-mali.ml/JO/2022/mali-jo-2022-18.pdf"
+  },
+  "dec2018": {
+   "titre": "Décret n°2018-0006/PM-RM du 10 janvier 2018 (répartition des services publics, ancien), Journal officiel n°02 de 2018",
+   "url": "https://sgg-mali.ml/JO/2018/mali-jo-2018-02.pdf"
+  },
+  "koulouba_ai": {
+   "titre": "Présidence de la République, page « Les Autorités indépendantes »",
+   "url": "https://koulouba.ml/autorites-independantes/"
+  },
+  "koulouba_sr": {
+   "titre": "Présidence de la République, page « Les structures rattachées »",
+   "url": "https://koulouba.ml/la-presidence/les-structures-rattachees/"
+  }
+ },
+ "chiffres": {
+  "groupes": 37,
+  "institutions": 7,
+  "ministeres": 28,
+  "services": 86,
+  "verifies": 93,
+  "non_verifies": 0,
+  "en_panne": 14,
+  "non_trouves": 14
+ },
+ "groupes": [
+  {
+   "id": "presidence",
+   "categorie": "institution",
+   "nom": "Présidence de la Transition (Présidence de la République)",
+   "source_groupe": "const",
+   "site": {
+    "url": "https://koulouba.ml/",
+    "etat": "verifie",
+    "constat": "pied de page « Présidence de la République du MALI »"
+   },
+   "services": [
+    {
+     "nom": "Commissariat à la Sécurité Alimentaire",
+     "sigle": "CSA",
+     "url": "https://csa.gouv.ml/presentation/",
+     "etat": "verifie",
+     "constat": "page « Présentation » du Commissariat",
+     "rattachement": {
+      "source": "koulouba_sr",
+      "texte": "cité parmi « Les structures rattachées » de la Présidence ; son site dit qu'il est « institué auprès du Président de la République »",
+      "url": "https://koulouba.ml/la-presidence/les-structures-rattachees/"
+     }
+    }
+   ],
+   "remarques": []
+  },
+  {
+   "id": "primature",
+   "categorie": "institution",
+   "nom": "Primature (Premier ministre, chef du Gouvernement)",
+   "source_groupe": "const",
+   "site": {
+    "url": "https://primature.ml/",
+    "etat": "verifie",
+    "constat": "titre « Accueil - Primature », actualité du 28 décembre 2026"
+   },
+   "services": [
+    {
+     "nom": "Secrétariat Général du Gouvernement",
+     "sigle": "SGG",
+     "url": "https://sgg-mali.ml/",
+     "etat": "verifie",
+     "constat": "site du SGG, avec le Journal officiel",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service de la superstructure administrative de la Primature",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Contrôle Général des Services Publics",
+     "sigle": "CGSP",
+     "url": "https://cgsp.ml",
+     "etat": "verifie",
+     "constat": "site du CGSP",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central de la Primature",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Nationale des Archives du Mali",
+     "sigle": "DNAM",
+     "url": "https://archivesmali.gouv.ml",
+     "etat": "verifie",
+     "constat": "site de la DNAM (adresse donnée par primature.ml)",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central de la Primature",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Générale du Contentieux de l'État",
+     "sigle": "DGCE",
+     "url": "",
+     "etat": "non_trouve",
+     "constat": "l'adresse dgce.gouv.ml affiche seulement une page de maintenance",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central de la Primature",
+      "url": ""
+     }
+    },
+    {
+     "nom": "École Nationale d'Administration",
+     "sigle": "ENA",
+     "url": "https://enamali.ml/",
+     "etat": "verifie",
+     "constat": "titre « Accueil - ENA MALI »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé de la Primature",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "Archives nationales : la Présidence (koulouba.ml) donne une autre adresse, archivesnationalesdumali.gouv.ml, qui n'a pas pu être ouverte le 29 décembre 2026. Les deux adresses sont gardées ; seule archivesmali.gouv.ml a été vérifiée.",
+    "Selon le décret n°2026-0469 du 4 août 2026, la Primature a aussi le CNAP, le CIGMA et l'AGEFAU : aucun site propre n'a été trouvé pour eux."
+   ]
+  },
+  {
+   "id": "cnt",
+   "categorie": "institution",
+   "nom": "Conseil National de Transition (organe législatif de la Transition)",
+   "source_groupe": "const",
+   "site": {
+    "url": "https://cnt-mali.ml/",
+    "etat": "verifie",
+    "constat": "titre « Conseil National de Transition (CNT) - République du Mali », actualités de décembre 2026"
+   },
+   "services": [],
+   "remarques": [
+    "La Constitution de 2023 prévoit un Parlement (article 36). Pendant la Transition, c'est le Conseil National de Transition qui vote les lois.",
+    "L'ancienne adresse de l'Assemblée nationale, assemblee-nationale.ml, renvoie le 29 décembre 2026 vers un site étranger sans rapport : elle n'est pas donnée ici."
+   ]
+  },
+  {
+   "id": "cour-supreme",
+   "categorie": "institution",
+   "nom": "Cour suprême",
+   "source_groupe": "const",
+   "site": {
+    "url": "https://www.coursupreme.ml/",
+    "etat": "verifie",
+    "constat": "titre « Accueil - Cour Supreme du Mali »"
+   },
+   "services": [
+    {
+     "nom": "Section des Comptes de la Cour Suprême du Mali",
+     "sigle": "",
+     "url": "https://www.sc-coursupreme.ml/",
+     "etat": "verifie",
+     "constat": "publications de juin 2026",
+     "rattachement": {
+      "source": "site",
+      "texte": "lien « Section des comptes » sur le site de la Cour suprême",
+      "url": "https://www.coursupreme.ml/"
+     }
+    }
+   ],
+   "remarques": []
+  },
+  {
+   "id": "cour-constitutionnelle",
+   "categorie": "institution",
+   "nom": "Cour constitutionnelle",
+   "source_groupe": "const",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "courconstitutionnelle.ml (adresse donnée par le CNT) affiche seulement « Une nouvelle version arrive bientôt » ; cour-constitutionnelle.ml (adresse donnée par la Cour suprême) n'a pas répondu le 29 décembre 2026"
+   },
+   "services": [],
+   "remarques": []
+  },
+  {
+   "id": "cour-des-comptes",
+   "categorie": "institution",
+   "nom": "Cour des comptes",
+   "source_groupe": "const",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "aucun site trouvé ; le contrôle des comptes est fait par la Section des Comptes de la Cour suprême (voir Cour suprême)"
+   },
+   "services": [],
+   "remarques": []
+  },
+  {
+   "id": "cesec",
+   "categorie": "institution",
+   "nom": "Conseil économique, social, environnemental et culturel",
+   "source_groupe": "const",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "aucun site propre trouvé ; seule une page d'information existe sur primature.ml"
+   },
+   "services": [],
+   "remarques": []
+  },
+  {
+   "id": "autorites",
+   "categorie": "autorites",
+   "nom": "Autorités administratives indépendantes",
+   "source_groupe": "",
+   "site": {
+    "url": "",
+    "etat": "",
+    "constat": ""
+   },
+   "services": [
+    {
+     "nom": "Haute Autorité de la Communication",
+     "sigle": "HAC",
+     "url": "https://www.hac.ml/",
+     "etat": "verifie",
+     "constat": "site de la HAC",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "autorité administrative indépendante, inscrite dans la partie Primature du décret",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Autorité de Protection des Données à caractère Personnel",
+     "sigle": "APDP",
+     "url": "https://www.apdp.ml/",
+     "etat": "verifie",
+     "constat": "site de l'APDP",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "autorité administrative indépendante, inscrite dans la partie Primature du décret",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Autorité de Régulation des Marchés Publics et des Délégations de Service Public",
+     "sigle": "ARMDS",
+     "url": "https://www.armds.ml/qui-sommes-nous/",
+     "etat": "verifie",
+     "constat": "page « Qui sommes-nous » : « Autorité Administrative Indépendante »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "autorité administrative indépendante, inscrite dans la partie Primature du décret (sigle écrit « AMRDS » dans le décret)",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Office Central de Lutte contre l'Enrichissement Illicite",
+     "sigle": "OCLEI",
+     "url": "",
+     "etat": "non_trouve",
+     "constat": "l'adresse oclei.ml répond, mais sa page contient une publicité de jeux d'argent en ligne : site probablement piraté, non retenu",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "autorité administrative indépendante, inscrite dans la partie Primature du décret",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Autorité Indépendante de Gestion des Élections",
+     "sigle": "AIGE",
+     "url": "https://aige-mali.ml/",
+     "etat": "verifie",
+     "constat": "site de l'AIGE",
+     "rattachement": {
+      "source": "loi2022",
+      "texte": "« Il est créé une autorité indépendante de gestion des élections »",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Médiateur de la République",
+     "sigle": "",
+     "url": "https://www.mediateurdumali.com/",
+     "etat": "verifie",
+     "constat": "site du Médiateur de la République du Mali",
+     "rattachement": {
+      "source": "koulouba_ai",
+      "texte": "cité parmi « Les Autorités indépendantes »",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Bureau du Vérificateur Général",
+     "sigle": "BVG",
+     "url": "https://www.bvg-mali.org/",
+     "etat": "verifie",
+     "constat": "site du Bureau du Vérificateur Général du Mali",
+     "rattachement": {
+      "source": "koulouba_ai",
+      "texte": "« Le Vérificateur Général » cité parmi « Les Autorités indépendantes »",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Autorité Malienne de Régulation des Télécommunications/TIC et des Postes",
+     "sigle": "AMRTP",
+     "url": "https://amrtp.ml/",
+     "etat": "verifie",
+     "constat": "titre « AMRTP - Régulateur télécom », la page dit « AMRTP est une AAI »",
+     "rattachement": {
+      "source": "site",
+      "texte": "la page d'accueil dit : « Autorité administrative indépendante »",
+      "url": "https://amrtp.ml/"
+     }
+    }
+   ],
+   "remarques": [
+    "Le décret n°2026-0469 cite aussi la CREE (Commission de Régulation de l'Électricité et de l'Eau) dans la partie Primature : aucun site propre n'a été trouvé.",
+    "D'autres autorités indépendantes sont rangées sous leur ministère dans le décret : la CENTIF (Économie et Finances), l'AGRV (Réconciliation) et la CNDH (Justice). Elles sont placées dans ces ministères ici aussi."
+   ]
+  },
+  {
+   "id": "defense",
+   "categorie": "ministere",
+   "nom": "Ministère de la Défense et des Anciens Combattants",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://defense.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page affiche « Account Suspended »",
+    "par": "sur capture d'écran",
+    "etat_texte": "compte d'hébergement suspendu"
+   },
+   "services": [
+    {
+     "nom": "Forces Armées Maliennes",
+     "sigle": "FAMa",
+     "url": "https://fama.mil.ml/",
+     "etat": "verifie",
+     "constat": "site des Forces Armées Maliennes",
+     "rattachement": {
+      "source": "site",
+      "texte": "page « Ministère de la Défense et des Anciens Combattants » du site des FAMa : « Organiser, équiper et administrer les Forces Armées Maliennes »",
+      "url": "https://fama.mil.ml/etat-major/ministere-de-la-defense-et-des-anciens-combattants/"
+     }
+    },
+    {
+     "nom": "Direction des Écoles Militaires",
+     "sigle": "DEM",
+     "url": "https://dem.concoursfama.ml/",
+     "etat": "verifie",
+     "constat": "site des concours de la DEM",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "École de Guerre du Mali",
+     "sigle": "EGM",
+     "url": "https://egm-defense.gouv.ml/",
+     "etat": "verifie",
+     "constat": "« Ministère de la Défense et des Anciens Combattants » affiché sous le titre du site",
+     "rattachement": {
+      "source": "site",
+      "texte": "le site affiche le nom du ministère sous son titre",
+      "url": "https://egm-defense.gouv.ml/"
+     }
+    },
+    {
+     "nom": "Prytanée Militaire de Kati",
+     "sigle": "PMK",
+     "url": "https://pmk.ml/",
+     "etat": "verifie",
+     "constat": "site du Prytanée",
+     "rattachement": {
+      "source": "site",
+      "texte": "la DEM « assure la coordination des établissements suivants : ... Prytanée Militaire de Kati »",
+      "url": "https://fama.mil.ml/etat-major/direction-des-ecoles-militaires"
+     }
+    },
+    {
+     "nom": "École de Maintien de la Paix Alioune Blondin Beye",
+     "sigle": "EMP-ABB",
+     "url": "https://www.empbamako.org/en/",
+     "etat": "verifie",
+     "constat": "site de l'École (page en anglais)",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "Depuis le décret n°2026-0254/PT-RM du 4 mai 2026, le Président de la Transition assume les fonctions de ministre de la Défense et des Anciens Combattants ; le décret n°2026-0255/PT-RM nomme un ministre délégué auprès du ministre de la Défense.",
+    "Garde nationale : placée sous l'autorité du ministre de la Défense et mise à la disposition du ministre de la Sécurité pour emploi (sites fama.mil.ml et securite.gouv.ml). Aucun site propre trouvé.",
+    "Le Prytanée militaire a une deuxième adresse, prytaneemilitairekati.ml, qui n'a pas pu être ouverte le 29 décembre 2026."
+   ]
+  },
+  {
+   "id": "finances",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Économie et des Finances",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://www.finances.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page ne s'ouvre pas (délai dépassé)",
+    "par": "sur capture d'écran",
+    "etat_texte": "ne répond pas"
+   },
+   "services": [
+    {
+     "nom": "Direction Générale du Budget",
+     "sigle": "DGB",
+     "url": "http://www.budget.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de la Direction Générale du Budget",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Générale des Douanes",
+     "sigle": "DGD",
+     "url": "https://douanes.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site des Douanes du Mali",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Générale des Impôts",
+     "sigle": "DGI",
+     "url": "https://www.dgi.gouv.ml/",
+     "etat": "verifie",
+     "constat": "titre « Bienvenue à la - Direction Générale des Impôts du Mali », actualité du 21 décembre 2026",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Générale du Trésor et de la Comptabilité Publique",
+     "sigle": "DGTCP",
+     "url": "https://tresor.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site du Trésor public",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Générale des Marchés Publics et des Délégations de Service Public",
+     "sigle": "DGMP-DSP",
+     "url": "",
+     "etat": "non_trouve",
+     "constat": "dgmp.gouv.ml renvoie vers marchespublics.ml, qui ne montre qu'un titre",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Cellule d'Appui à la Réforme des Finances Publiques",
+     "sigle": "CARFIP",
+     "url": "",
+     "etat": "non_trouve",
+     "constat": "carfip.finances.gouv.ml répond, mais son contenu s'arrête en 2018",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service rattaché du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Institut National de la Statistique",
+     "sigle": "INSTAT",
+     "url": "https://instat-mali.org/fr",
+     "etat": "verifie",
+     "constat": "site de l'INSTAT",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Société du Pari Mutuel Urbain du Mali",
+     "sigle": "PMU-MALI",
+     "url": "",
+     "etat": "non_trouve",
+     "constat": "pmu.ml répond, mais le nom de l'organisme n'apparaît pas sur la page",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Cellule Nationale de Traitement des Informations Financières",
+     "sigle": "CENTIF",
+     "url": "https://centif.ml/",
+     "etat": "verifie",
+     "constat": "site de la CENTIF",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "autorité administrative indépendante, inscrite dans la partie du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran"
+    }
+   ],
+   "remarques": [
+    "Deux adresses pour le ministère : finances.gouv.ml (liée par la DGI et les Douanes) et finances.ml (liée par le site du Budget). La première ne répondait pas le 29 décembre 2026 ; la seconde n'a pas pu être vérifiée.",
+    "Pour les marchés publics, le site de la DGI donne l'adresse dgmp.gov.ml, alors que les recherches donnent dgmp.gouv.ml."
+   ]
+  },
+  {
+   "id": "reconciliation",
+   "categorie": "ministere",
+   "nom": "Ministère de la Réconciliation, de la Paix et de la Cohésion nationale",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://reconciliation.gouv.ml/",
+    "etat": "verifie",
+    "constat": "sigle MRPCN, page « Présentation » au nom du ministère ; dernier article du 26 juin 2026"
+   },
+   "services": [],
+   "remarques": [
+    "Aucun site propre trouvé pour les organismes du ministère (ADNM, AGRV, Centre pour la Promotion de la Paix et de l'Unité au Mali)."
+   ]
+  },
+  {
+   "id": "justice",
+   "categorie": "ministere",
+   "nom": "Ministère de la Justice et des Droits de l'Homme",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "http://www.justice.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre « ACCUEIL | MJDH », actualités du 14 décembre 2026"
+   },
+   "services": [
+    {
+     "nom": "Direction Nationale de l'Administration de la Justice",
+     "sigle": "DNAJ",
+     "url": "https://dnaj.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de la DNAJ",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Nationale des Affaires Judiciaires et du Sceau",
+     "sigle": "DNAJS",
+     "url": "",
+     "etat": "non_trouve",
+     "constat": "dnajs.gouv.ml affiche une page d'attente qui annonce l'ouverture du site le 1er janvier 2027",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Institut National de Formation Judiciaire Maître Demba Diallo",
+     "sigle": "INFJ",
+     "url": "https://infj.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de l'INFJ",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Commission Nationale des Droits de l'Homme",
+     "sigle": "CNDH",
+     "url": "https://www.cndhmali.ml",
+     "etat": "verifie",
+     "constat": "site de la CNDH",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "autorité administrative indépendante, inscrite dans la partie du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": []
+  },
+  {
+   "id": "administration-territoriale",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Administration territoriale et de la Décentralisation",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://matd.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre au nom du ministère, article du 9 décembre 2026"
+   },
+   "services": [
+    {
+     "nom": "Direction Générale des Collectivités Territoriales",
+     "sigle": "DGCT",
+     "url": "https://dgct.gouv.ml/",
+     "etat": "verifie",
+     "constat": "titre « Direction Générale des Collectivités Territoriales », article du 4 décembre 2026",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Nationale des Frontières",
+     "sigle": "DNF",
+     "url": "https://www.frontieres.ml/",
+     "etat": "verifie",
+     "constat": "titre « DIRECTION NATIONALE DES FRONTIERES », « © DNF 2026 »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Agence Nationale d'Investissement des Collectivités Territoriales",
+     "sigle": "ANICT",
+     "url": "https://anict.gouv.ml/",
+     "etat": "panne",
+     "constat": "la page affiche « Account Suspended »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran",
+     "etat_texte": "compte d'hébergement suspendu"
+    },
+    {
+     "nom": "Agence Nationale de Sécurisation des Actes d'État Civil",
+     "sigle": "ANSAEC",
+     "url": "https://www.ansaec.ml/",
+     "etat": "verifie",
+     "constat": "la page se dit « Site officiel » de l'ANSAEC",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Centre de Formation des Collectivités Territoriales",
+     "sigle": "CFCT",
+     "url": "http://cfctmali.ml/",
+     "etat": "verifie",
+     "constat": "site du CFCT",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "Le site de la Direction Nationale des Frontières montre deux ministères : « Ministère de la Sécurité et de la Protection civile » sur le logo et « Ministère de l'Administration territoriale et de la Décentralisation » dans les contacts. Le décret n°2026-0469 la place à l'Administration territoriale."
+   ]
+  },
+  {
+   "id": "refondation",
+   "categorie": "ministere",
+   "nom": "Ministère de la Refondation de l'État, chargé des Relations avec les Institutions",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://refondation.gouv.ml/",
+    "etat": "panne",
+    "constat": "le site renvoie l'erreur HTTP 500",
+    "par": "sur capture d'écran",
+    "etat_texte": "erreur du site (500)"
+   },
+   "services": [
+    {
+     "nom": "Commissariat au Développement Institutionnel",
+     "sigle": "CDI",
+     "url": "https://cdi.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site du Commissariat au Développement Institutionnel",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran"
+    }
+   ],
+   "remarques": [
+    "Commissariat au Développement Institutionnel : deux adresses trouvées, cdi.gouv.ml (vérifiée) et developpementinstitutionnel.gouv.ml (non vérifiée). Le site du ministère du Travail et de la Fonction publique le range encore parmi ses services centraux, alors que le décret n°2026-0469 le place à la Refondation de l'État."
+   ]
+  },
+  {
+   "id": "securite",
+   "categorie": "ministere",
+   "nom": "Ministère de la Sécurité et de la Protection civile",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://securite.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre au nom du ministère, « © M.S.P.C 2026 »"
+   },
+   "services": [
+    {
+     "nom": "Direction Générale de la Police Nationale",
+     "sigle": "DGPN",
+     "url": "https://police.gouv.ml/",
+     "etat": "verifie",
+     "constat": "titre « Accueil - Police Nationale », « © 2026 Direction Générale de la Police Nationale du Mali »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Générale de la Protection Civile",
+     "sigle": "DGPC",
+     "url": "https://dgpc.gouv.ml/index.php/la-dgpc/missions",
+     "etat": "verifie",
+     "constat": "page « Missions » de la DGPC",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "Aucun site propre trouvé pour la Gendarmerie nationale, la Garde nationale et l'Office central des Stupéfiants."
+   ]
+  },
+  {
+   "id": "transports",
+   "categorie": "ministere",
+   "nom": "Ministère des Transports et des Infrastructures",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "aucun site du ministère trouvé (seulement une page Facebook)"
+   },
+   "services": [
+    {
+     "nom": "Direction Générale des Transports",
+     "sigle": "DGT",
+     "url": "https://dgt.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de la DGT",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Aéroports du Mali",
+     "sigle": "ADM",
+     "url": "https://www.aeroportsdumali.ml/",
+     "etat": "verifie",
+     "constat": "le site se dit « Plateforme Officielle »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Fonds d'Entretien Routier",
+     "sigle": "FER-Mali",
+     "url": "https://fer.ml/",
+     "etat": "verifie",
+     "constat": "site du FER-Mali",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Agence Nationale de l'Aviation Civile",
+     "sigle": "ANAC",
+     "url": "https://anacmali.org/",
+     "etat": "verifie",
+     "constat": "site de l'ANAC",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Agence Nationale de la Météorologie",
+     "sigle": "Mali-Météo",
+     "url": "https://malimeteo.ml/",
+     "etat": "verifie",
+     "constat": "site de Mali-Météo",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "L'ancienne adresse de l'ANAC, anac-mali.org, renvoie vers un site de restaurant : elle n'est pas donnée ici.",
+    "Le site de l'ANAC donne deux autres adresses pour les Aéroports du Mali : aeroport-bamako.com (page sans le nom de l'organisme, avec de la publicité) et maliaeroports.com (non ouverte le 29 décembre 2026). Elles ne sont pas retenues.",
+    "Aucun site propre trouvé pour l'AGEROUTE, l'ANASER et l'Institut Géographique du Mali."
+   ]
+  },
+  {
+   "id": "affaires-etrangeres",
+   "categorie": "ministere",
+   "nom": "Ministère des Affaires étrangères et de la Coopération internationale",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://www.diplomatie.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page affiche « Account Suspended »",
+    "par": "sur capture d'écran",
+    "etat_texte": "compte d'hébergement suspendu"
+   },
+   "services": [
+    {
+     "nom": "Portail des Missions Diplomatiques et Postes Consulaires",
+     "sigle": "MDC",
+     "url": "https://diplomatiemdc.gouv.ml/",
+     "etat": "verifie",
+     "constat": "portail des missions diplomatiques et postes consulaires du Mali",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "services extérieurs du ministère : missions diplomatiques et postes consulaires",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "La liste des ambassades et consulats est dans la partie Ambassades de Beyrey."
+   ]
+  },
+  {
+   "id": "education",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Éducation nationale",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://porteduc.ml/",
+    "etat": "verifie",
+    "constat": "titre « PORTAIL - EDUCATION », pied de page « MEN - MINISTERE DE L'EDUCATION NATIONALE »"
+   },
+   "services": [
+    {
+     "nom": "Centre National des Examens et Concours de l'Éducation",
+     "sigle": "CNECE",
+     "url": "https://cnece-men-examens.ml/",
+     "etat": "verifie",
+     "constat": "le site dit « sous tutelle du Ministère de l'Éducation Nationale »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "L'ancien site education.gouv.ml (au nom de l'ancien « Ministère de l'Education Nationale et de l'Alphabétisation ») n'a pas pu être ouvert le 29 décembre 2026."
+   ]
+  },
+  {
+   "id": "enseignement-superieur",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Enseignement supérieur et de la Recherche scientifique",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://www.enseignementsuperieur.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre au nom du ministère, « Copyright © 2026 »"
+   },
+   "services": [
+    {
+     "nom": "Direction Générale de l'Enseignement Supérieur et de la Recherche Scientifique",
+     "sigle": "DGESRS",
+     "url": "https://dg-enseignementsup.ml/",
+     "etat": "verifie",
+     "constat": "site de la DGESRS",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Centre National des Œuvres Universitaires",
+     "sigle": "CENOU",
+     "url": "http://cenoumali.com",
+     "etat": "panne",
+     "constat": "l'adresse n'existe pas (introuvable)",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran",
+     "etat_texte": "adresse introuvable"
+    }
+   ],
+   "remarques": [
+    "Les universités et grandes écoles sont dans la partie Universités de Beyrey."
+   ]
+  },
+  {
+   "id": "mines",
+   "categorie": "ministere",
+   "nom": "Ministère des Mines",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://mines.gouv.ml/",
+    "etat": "verifie",
+    "constat": "site du Ministère des Mines",
+    "par": "sur capture d'écran"
+   },
+   "services": [],
+   "remarques": [
+    "Aucun site propre trouvé pour la DNGM, l'ONRP, la Chambre des Mines et les sociétés minières de l'État."
+   ]
+  },
+  {
+   "id": "energie-eau",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Énergie et de l'Eau",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://energie.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre « Accueil - Ministere de l'Energie et de l'Eau »"
+   },
+   "services": [
+    {
+     "nom": "Direction Nationale de l'Hydraulique",
+     "sigle": "DNH",
+     "url": "https://dnhmali.com/",
+     "etat": "verifie",
+     "constat": "site de la DNH",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Énergie du Mali",
+     "sigle": "EDM-SA",
+     "url": "https://www.edmsa.ml/",
+     "etat": "verifie",
+     "constat": "site d'EDM-SA",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Société Malienne de Patrimoine de l'Eau Potable",
+     "sigle": "SOMAPEP-SA",
+     "url": "https://www.somapep.ml",
+     "etat": "verifie",
+     "constat": "site de la SOMAPEP",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Société Malienne de Gestion de l'Eau Potable",
+     "sigle": "SOMAGEP-SA",
+     "url": "https://www.somagep.ml/",
+     "etat": "verifie",
+     "constat": "site de la SOMAGEP-SA",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran"
+    }
+   ],
+   "remarques": [
+    "L'AMADER, l'AMARAP, la Direction Nationale de l'Énergie et le Laboratoire National des Eaux ont seulement une page sur le site du ministère."
+   ]
+  },
+  {
+   "id": "sante",
+   "categorie": "ministere",
+   "nom": "Ministère de la Santé et du Développement social",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://www.sante.gov.ml/",
+    "etat": "verifie",
+    "constat": "site du Ministère de la Santé et du Développement Social (MSDS)"
+   },
+   "services": [
+    {
+     "nom": "Institut National de Santé Publique",
+     "sigle": "INSP",
+     "url": "https://insp.ml/",
+     "etat": "verifie",
+     "constat": "site de l'INSP",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Agence Nationale de Télésanté et d'Informatique Médicale",
+     "sigle": "ANTIM",
+     "url": "https://www.antim.sante.gov.ml",
+     "etat": "panne",
+     "constat": "la page ne s'ouvre pas (délai dépassé)",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran",
+     "etat_texte": "ne répond pas"
+    },
+    {
+     "nom": "Caisse Nationale d'Assurance Maladie",
+     "sigle": "CANAM",
+     "url": "https://www.canam.ml/",
+     "etat": "panne",
+     "constat": "la page ne s'ouvre pas (délai dépassé)",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran",
+     "etat_texte": "ne répond pas"
+    }
+   ],
+   "remarques": [
+    "Les hôpitaux et centres de santé sont dans la partie Santé de Beyrey.",
+    "Aucun site propre trouvé pour l'INPS, la CMSS, la PPM, le LNS et le CNTS."
+   ]
+  },
+  {
+   "id": "travail",
+   "categorie": "ministere",
+   "nom": "Ministère du Travail, de la Fonction publique et du Dialogue social",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://fonctionpublique.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre « ACCUEIL - Ministère du Travail, de la Fonction Publique et du Dialogue Social »"
+   },
+   "services": [
+    {
+     "nom": "Centre National des Concours de la Fonction Publique",
+     "sigle": "CNCFP",
+     "url": "https://cncfp.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site du CNCFP",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service rattaché du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": []
+  },
+  {
+   "id": "jeunesse-sports",
+   "categorie": "ministere",
+   "nom": "Ministère de la Jeunesse et des Sports, chargé de l'Instruction civique et de la Construction citoyenne",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "sports.gouv.ml affiche seulement « Site en maintenance » (© MJS 2021)"
+   },
+   "services": [
+    {
+     "nom": "Centre National de Promotion du Volontariat",
+     "sigle": "CNPV",
+     "url": "https://volontariat.ml/",
+     "etat": "verifie",
+     "constat": "le site dit « placé sous la tutelle du Ministère en charge de la Jeunesse »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Palais des Pionniers",
+     "sigle": "",
+     "url": "https://palaisdespionniers.ml/",
+     "etat": "verifie",
+     "constat": "le site dit « placé sous la tutelle du Ministère de la Jeunesse et des Sports »",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": []
+  },
+  {
+   "id": "maliens-exterieur",
+   "categorie": "ministere",
+   "nom": "Ministère des Maliens établis à l'Extérieur et de l'Intégration africaine",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://maliens-exterieur.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page affiche « Forbidden »",
+    "par": "sur capture d'écran",
+    "etat_texte": "accès interdit"
+   },
+   "services": [],
+   "remarques": [
+    "Aucun site propre trouvé pour la Délégation générale des Maliens de l'Extérieur et le CIGEM."
+   ]
+  },
+  {
+   "id": "agriculture",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Agriculture",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "http://magriculture.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page affiche « 502 Bad Gateway »",
+    "par": "sur capture d'écran",
+    "etat_texte": "erreur du site (502)"
+   },
+   "services": [
+    {
+     "nom": "Direction Nationale du Génie Rural",
+     "sigle": "DNGR",
+     "url": "https://dngr.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de la Direction Nationale du Génie Rural",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "service central du ministère",
+      "url": ""
+     },
+     "par": "sur capture d'écran"
+    },
+    {
+     "nom": "Institut d'Économie Rurale",
+     "sigle": "IER",
+     "url": "https://www.ier.ml/",
+     "etat": "verifie",
+     "constat": "site de l'IER",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Agence d'Aménagement des Terres et de Fourniture d'Eau d'Irrigation",
+     "sigle": "ATI",
+     "url": "https://atimali.ml/",
+     "etat": "verifie",
+     "constat": "site de l'ATI",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère ; son site dit aussi : « placée sous la tutelle du ministère de l'Agriculture » (ordonnance n°2015-016/P-RM du 2 avril 2015)",
+      "url": ""
+     },
+     "par": "sur capture d'écran"
+    },
+    {
+     "nom": "Compagnie Malienne pour le Développement des Textiles",
+     "sigle": "CMDT",
+     "url": "https://www.cmdt-mali.net",
+     "etat": "verifie",
+     "constat": "site de la CMDT",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Assemblée Permanente des Chambres d'Agriculture du Mali",
+     "sigle": "APCAM",
+     "url": "https://apcam.ml/",
+     "etat": "verifie",
+     "constat": "site de l'APCAM",
+     "rattachement": {
+      "source": "dec469",
+      "texte": "organisme personnalisé du ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "Deux autres adresses existent pour le secteur agricole : maep.gouv.ml et mdr.gouv.ml (« Ministère du Développement Rural », ancien nom). Aucune n'a pu être ouverte le 29 décembre 2026.",
+    "Aucun site propre trouvé pour l'Office du Niger, l'OPV et l'OHVN."
+   ]
+  },
+  {
+   "id": "entrepreneuriat",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Entrepreneuriat national, de l'Emploi et de la Formation professionnelle",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://menefp.gouv.ml/",
+    "etat": "verifie",
+    "constat": "page « Attributions du Ministre de l'Entrepreneuriat national, de l'Emploi et de la Formation professionnelle »"
+   },
+   "services": [
+    {
+     "nom": "Agence Nationale pour l'Emploi",
+     "sigle": "ANPE",
+     "url": "https://www.anpe-mali.org/",
+     "etat": "verifie",
+     "constat": "site de l'ANPE",
+     "rattachement": {
+      "source": "site",
+      "texte": "citée parmi les « Organismes personnalisés » sur le site du ministère",
+      "url": "https://menefp.gouv.ml/le-ministere/"
+     }
+    },
+    {
+     "nom": "Agence pour la Promotion de l'Emploi des Jeunes",
+     "sigle": "APEJ",
+     "url": "https://apej.ml/",
+     "etat": "verifie",
+     "constat": "site de l'APEJ (dernière mise à jour en juin 2024)",
+     "rattachement": {
+      "source": "site",
+      "texte": "citée parmi les « Organismes personnalisés » sur le site du ministère",
+      "url": "https://menefp.gouv.ml/le-ministere/"
+     }
+    },
+    {
+     "nom": "Fonds d'Appui à la Formation Professionnelle et à l'Apprentissage",
+     "sigle": "FAFPA",
+     "url": "https://fafpa.ml/",
+     "etat": "verifie",
+     "constat": "site du FAFPA",
+     "rattachement": {
+      "source": "site",
+      "texte": "cité parmi les « Organismes personnalisés » sur le site du ministère",
+      "url": "https://menefp.gouv.ml/le-ministere/"
+     }
+    },
+    {
+     "nom": "Observatoire National de l'Emploi et de la Formation",
+     "sigle": "ONEF",
+     "url": "https://onef.ml/",
+     "etat": "verifie",
+     "constat": "site de l'ONEF",
+     "rattachement": {
+      "source": "site",
+      "texte": "cité parmi les « Organismes personnalisés » sur le site du ministère",
+      "url": "https://menefp.gouv.ml/le-ministere/"
+     }
+    }
+   ],
+   "remarques": []
+  },
+  {
+   "id": "femme",
+   "categorie": "ministere",
+   "nom": "Ministère de la Promotion de la Femme, de l'Enfant et de la Famille",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://mpfef.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre « Accueil - MPFEF »"
+   },
+   "services": [],
+   "remarques": [
+    "Aucun site propre trouvé pour le CNDIFE et le Centre Aoua Keïta."
+   ]
+  },
+  {
+   "id": "industrie-commerce",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Industrie et du Commerce",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "l'ancienne adresse miic.gouv.ml ne s'ouvre pas et les moteurs de recherche y trouvent des pages sans rapport : adresse douteuse, non retenue"
+   },
+   "services": [
+    {
+     "nom": "Agence pour la Promotion des Investissements au Mali",
+     "sigle": "API-MALI",
+     "url": "https://apimali.gov.ml/",
+     "etat": "verifie",
+     "constat": "site de l'API-Mali",
+     "rattachement": {
+      "source": "site",
+      "texte": "« placée sous la tutelle du ministère de l'industrie et du commerce »",
+      "url": "https://apimali.gov.ml/en/"
+     }
+    },
+    {
+     "nom": "Direction Générale du Commerce, de la Consommation et de la Concurrence",
+     "sigle": "DGCC",
+     "url": "https://dgcc.ml/",
+     "etat": "verifie",
+     "constat": "en-tête « RÉPUBLIQUE DU MALI - Ministère de l'Industrie et du Commerce »",
+     "rattachement": {
+      "source": "site",
+      "texte": "en-tête du site : « Ministère de l'Industrie et du Commerce »",
+      "url": "https://dgcc.ml/"
+     }
+    },
+    {
+     "nom": "Agence pour la Promotion des Exportations du Mali",
+     "sigle": "APEX-MALI",
+     "url": "https://apex-mali.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de l'APEX-Mali",
+     "rattachement": {
+      "source": "site",
+      "texte": "« placé sous la tutelle du Ministre chargé du Commerce Extérieur »",
+      "url": "https://apex-mali.gouv.ml/apex-mali/"
+     }
+    },
+    {
+     "nom": "Chambre de Commerce et d'Industrie du Mali",
+     "sigle": "CCIM",
+     "url": "https://www.cci.ml/",
+     "etat": "verifie",
+     "constat": "site de la CCIM (copie du 26 octobre 2026)",
+     "rattachement": {
+      "source": "dec2018",
+      "texte": "organisme personnalisé du « ministère du Commerce et de la Concurrence » dans le décret de 2018 (ancien nom du ministère)",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Observatoire National de l'Industrie",
+     "sigle": "ONI",
+     "url": "https://observatoirenationaldelindustrie.ml/",
+     "etat": "verifie",
+     "constat": "site de l'Observatoire National de l'Industrie",
+     "rattachement": {
+      "source": "site",
+      "texte": "un document du site dit : « Le Ministère de l'Industrie et du Commerce, à travers l'Observatoire National de l'Industrie »",
+      "url": ""
+     },
+     "par": "sur capture d'écran"
+    }
+   ],
+   "remarques": [
+    "Le décret n°2026-0469 n'a pas pu être lu jusqu'à la partie de ce ministère : les rattachements viennent des sites des services eux-mêmes."
+   ]
+  },
+  {
+   "id": "urbanisme",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Urbanisme, de l'Habitat, des Domaines, de l'Aménagement du Territoire et de la Population",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://www.muh.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page ne s'ouvre pas (délai dépassé)",
+    "par": "sur capture d'écran",
+    "etat_texte": "ne répond pas"
+   },
+   "services": [
+    {
+     "nom": "Direction Nationale de l'Aménagement du Territoire",
+     "sigle": "DNAT",
+     "url": "https://dnat.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de la DNAT",
+     "rattachement": {
+      "source": "site",
+      "texte": "page « Cadre institutionnel » : rattachée au ministère de l'Urbanisme, de l'Habitat, des Domaines, de l'Aménagement du Territoire et de la Population",
+      "url": "https://dnat.gouv.ml/cadre-institutionnel/"
+     }
+    },
+    {
+     "nom": "Direction Nationale de la Population",
+     "sigle": "DNP",
+     "url": "https://www.dnp-mali.ml/",
+     "etat": "verifie",
+     "constat": "site de la DNP",
+     "rattachement": {
+      "source": "site",
+      "texte": "« placée sous la tutelle du Ministère chargé de la Population »",
+      "url": "https://www.population-kunnafoni.gouv.ml/"
+     }
+    },
+    {
+     "nom": "Office Malien de l'Habitat",
+     "sigle": "OMH",
+     "url": "https://omh-mali.ml/",
+     "etat": "verifie",
+     "constat": "site de l'OMH",
+     "rattachement": {
+      "source": "site",
+      "texte": "en-tête du site au nom du ministère de l'Urbanisme et de l'Habitat, des Domaines, de l'Aménagement du Territoire et de la Population",
+      "url": "https://omh-mali.ml/"
+     }
+    }
+   ],
+   "remarques": [
+    "La Direction Nationale de la Population a aussi une bibliothèque numérique : population-kunnafoni.gouv.ml."
+   ]
+  },
+  {
+   "id": "environnement",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Environnement, de l'Assainissement et du Développement durable",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://environnement.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page affiche « Account Suspended »",
+    "par": "sur capture d'écran",
+    "etat_texte": "compte d'hébergement suspendu"
+   },
+   "services": [
+    {
+     "nom": "Agence de l'Environnement et du Développement Durable",
+     "sigle": "AEDD",
+     "url": "https://aedd.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de l'AEDD",
+     "rattachement": {
+      "source": "site",
+      "texte": "pied de page : « sous la tutelle du Ministère de l'Environnement, de l'Assainissement et du Développement Durable »",
+      "url": "https://aedd.gouv.ml/"
+     }
+    },
+    {
+     "nom": "Direction Générale des Eaux et Forêts",
+     "sigle": "DGEF",
+     "url": "https://eauxetforets.ml/",
+     "etat": "verifie",
+     "constat": "site des Eaux et Forêts",
+     "rattachement": {
+      "source": "site",
+      "texte": "« Direction Nationale des Eaux et Forêts (DNEF) » citée parmi les services rattachés du ministère (ancien nom)",
+      "url": "https://environnement.gouv.ml/services-rattaches/"
+     }
+    },
+    {
+     "nom": "Agence Nationale de Gestion des Stations d'Épuration du Mali",
+     "sigle": "ANGESEM",
+     "url": "https://angesemmali.ml/",
+     "etat": "verifie",
+     "constat": "site de l'ANGESEM",
+     "rattachement": {
+      "source": "site",
+      "texte": "citée parmi les services rattachés du ministère",
+      "url": "https://environnement.gouv.ml/services-rattaches/"
+     },
+     "par": "sur capture d'écran"
+    }
+   ],
+   "remarques": [
+    "L'ancienne adresse de l'ANGESEM, angesem.com, est maintenant un site de vidéos sans rapport : elle n'est pas donnée ici."
+   ]
+  },
+  {
+   "id": "communication",
+   "categorie": "ministere",
+   "nom": "Ministère de la Communication, de l'Économie numérique et de la Modernisation de l'Administration",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://communication.gouv.ml/",
+    "etat": "panne",
+    "constat": "la page affiche une « erreur critique » du site (WordPress)",
+    "par": "sur capture d'écran",
+    "etat_texte": "erreur critique du site"
+   },
+   "services": [],
+   "remarques": [
+    "Une deuxième adresse, mcen.gouv.ml, n'a pas pu être ouverte le 29 décembre 2026.",
+    "L'AMAP a un site (voir « Autres sites publics »), mais aucune source officielle lue ne dit son ministère de tutelle. L'ORTM et l'AGETIC n'ont pas pu être vérifiés.",
+    "L'AMRTP est une autorité administrative indépendante : voir ce groupe."
+   ]
+  },
+  {
+   "id": "culture",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Artisanat, de la Culture, de l'Industrie hôtelière et du Tourisme",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "https://ministere-culture.ml/",
+    "etat": "verifie",
+    "constat": "pied de page « Site web officiel du Ministère... »"
+   },
+   "services": [
+    {
+     "nom": "Agence de Promotion Touristique du Mali",
+     "sigle": "APTM",
+     "url": "https://malitourisme.com/",
+     "etat": "verifie",
+     "constat": "site Malitourisme de l'APTM",
+     "rattachement": {
+      "source": "site",
+      "texte": "citée parmi les organismes personnalisés du ministère",
+      "url": "https://ministere-culture.ml/services-ministere-culture-mali/"
+     }
+    },
+    {
+     "nom": "Bureau Malien du Droit d'Auteur",
+     "sigle": "BUMDA",
+     "url": "http://bumda.ml/",
+     "etat": "panne",
+     "constat": "l'adresse n'existe pas (introuvable)",
+     "rattachement": {
+      "source": "site",
+      "texte": "cité parmi les organismes personnalisés du ministère",
+      "url": "https://ministere-culture.ml/services-ministere-culture-mali/"
+     },
+     "par": "sur capture d'écran",
+     "etat_texte": "adresse introuvable"
+    }
+   ],
+   "remarques": [
+    "Aucun site propre trouvé pour le Musée national et la Bibliothèque nationale (l'adresse bn.gouv.ml n'a pas pu être ouverte)."
+   ]
+  },
+  {
+   "id": "affaires-religieuses",
+   "categorie": "ministere",
+   "nom": "Ministère des Affaires religieuses, du Culte et des Coutumes",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "aucun site du ministère trouvé"
+   },
+   "services": [],
+   "remarques": [
+    "La Maison du Hadj a une plateforme web (voir « Autres sites publics »), mais elle ne nomme pas son ministère."
+   ]
+  },
+  {
+   "id": "elevage-peche",
+   "categorie": "ministere",
+   "nom": "Ministère de l'Élevage et de la Pêche",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "http://mep.gouv.ml/",
+    "etat": "verifie",
+    "constat": "titre « Ministère de l'Elevage et de la pêche » ; dernière actualité du 8 octobre 2024"
+   },
+   "services": [],
+   "remarques": [
+    "Aucun site propre trouvé pour le Laboratoire Central Vétérinaire et la Direction Nationale des Services Vétérinaires."
+   ]
+  },
+  {
+   "id": "reformes-politiques",
+   "categorie": "ministere",
+   "nom": "Ministre délégué auprès du Premier ministre, chargé des Réformes politiques et du Soutien au Processus électoral",
+   "source_groupe": "dec62",
+   "site": {
+    "url": "",
+    "etat": "non_trouve",
+    "constat": "aucun site trouvé (seulement une page Facebook)"
+   },
+   "services": [],
+   "remarques": []
+  },
+  {
+   "id": "autres",
+   "categorie": "autres",
+   "nom": "Autres sites publics (ministère de tutelle non confirmé)",
+   "source_groupe": "",
+   "site": {
+    "url": "",
+    "etat": "",
+    "constat": ""
+   },
+   "services": [
+    {
+     "nom": "Agence Malienne de Presse et Publicité",
+     "sigle": "AMAP",
+     "url": "https://amap.ml/",
+     "etat": "verifie",
+     "constat": "site de l'AMAP",
+     "rattachement": {
+      "source": "",
+      "texte": "aucune source officielle lue ne dit son ministère de tutelle",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Direction Générale des Domaines et du Cadastre",
+     "sigle": "DGDC",
+     "url": "https://dndc.gouv.ml/",
+     "etat": "verifie",
+     "constat": "site de la DGDC",
+     "rattachement": {
+      "source": "",
+      "texte": "le site ne dit pas son ministère de tutelle",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Agence de Cessions Immobilières",
+     "sigle": "ACI-SA",
+     "url": "http://www.aci-sa.ml/",
+     "etat": "verifie",
+     "constat": "site de l'ACI",
+     "rattachement": {
+      "source": "",
+      "texte": "le site ne cite aucun ministère",
+      "url": ""
+     }
+    },
+    {
+     "nom": "Maison du Hadj (plateforme web)",
+     "sigle": "MDH",
+     "url": "https://mdhmali.net/",
+     "etat": "verifie",
+     "constat": "plateforme de la Maison du Hadj",
+     "rattachement": {
+      "source": "",
+      "texte": "le site ne cite aucun ministère",
+      "url": ""
+     }
+    }
+   ],
+   "remarques": [
+    "Ces sites ont été ouverts et sont bien ceux de ces organismes, mais aucune source officielle lue ne dit de quel ministère ils dépendent : ils ne sont donc rangés sous aucun ministère."
+   ]
+  }
+ ]
+}

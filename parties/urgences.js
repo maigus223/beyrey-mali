@@ -40,7 +40,7 @@
   }
 
   P = {
-    id: "u", nom: "Numéros d'urgence", court: "Urgence",
+    id: "u", domaine: "sante", menu: "Urgences", nom: "Numéros d'urgence", court: "Urgence",
     bandeau: "numéros publiés par le Ministère de la Santé et du Développement Social le " + D.source.publication + ".",
     resume: "Protection civile, Police, Gendarmerie, Gestion des crises, Garde nationale et Numéro vert Santé : qui appeler, et pour quoi.",
     sourceCourte: "Ministère de la Santé, " + D.source.publication,

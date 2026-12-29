@@ -101,7 +101,7 @@
   }
 
   P = {
-    id: "og", nom: "ONG, associations et fondations", court: "ONG",
+    id: "og", domaine: "societe", menu: "ONG", nom: "ONG, associations et fondations", court: "ONG",
     bandeau: "Annuaire tiré de six sources publiques, chaque information avec sa source.",
     resume: "Les ONG, associations, fondations et organismes publiés par PADEV-MALI, FONGIM, MaliAtlas, la base pS-Eau, le Journal officiel et les Nations unies au Mali.",
     sourceCourte: "6 sources, décembre 2026",

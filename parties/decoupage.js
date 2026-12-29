@@ -255,7 +255,7 @@
 
 
   P = {
-    id: "d", nom: "Découpage 2023", court: "Découpage",
+    id: "d", domaine: "territoire", menu: "Découpage 2023", nom: "Découpage 2023", court: "Découpage",
     bandeau: "le code administratif de chaque localité, selon les lois du 13 mars 2023.",
     resume: "Régions, cercles, communes, villages, fractions et quartiers, avec leur code administratif.",
     sourceCourte: "Lois n°2023-005, 2023-006 et 2023-007",

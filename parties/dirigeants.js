@@ -63,7 +63,7 @@
   }
 
   P = {
-    id: "dg", nom: "Dirigeants", court: "Dir.",
+    id: "dg", domaine: "etat", menu: "Dirigeants", nom: "Dirigeants", court: "Dir.",
     bandeau: "Chefs d'État, Premiers ministres et présidents de l'Assemblée nationale depuis 1960.",
     resume: "Les Chefs d'État, Premiers ministres et présidents de l'Assemblée nationale du Mali depuis 1960.",
     sourceCourte: "Présidence, Primature, Assemblée, JO",

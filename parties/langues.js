@@ -24,7 +24,7 @@
   }
 
   P = {
-    id: "lg", nom: "Langues officielles", court: "Langue",
+    id: "lg", domaine: "territoire", menu: "Langues", nom: "Langues officielles", court: "Langue",
     bandeau: "Constitution du 22 juillet 2023 et Journal officiel du 29 septembre 2017.",
     resume: "Les 13 langues nationales, devenues langues officielles avec la Constitution de 2023 ; le français est la langue de travail.",
     sourceCourte: "Constitution de 2023, article 31",

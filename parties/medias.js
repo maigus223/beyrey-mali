@@ -82,7 +82,7 @@
   }
 
   P = {
-    id: "md", nom: "Médias", court: "Médias",
+    id: "md", domaine: "societe", menu: "Médias", nom: "Médias", court: "Médias",
     bandeau: "radios, télévisions et distributeurs autorisés, répertoires de la HAC.",
     resume: "Les radios, télévisions et distributeurs autorisés par la Haute Autorité de la Communication.",
     sourceCourte: "HAC, répertoires des médias",

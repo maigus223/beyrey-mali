@@ -76,7 +76,7 @@
   }
 
   P = {
-    id: "am", nom: "Ambassades", court: "Amb.",
+    id: "am", domaine: "etat", menu: "Ambassades", nom: "Ambassades", court: "Amb.",
     bandeau: "ambassades et consulats du Mali à l'étranger, décret n°2012-070/P-RM.",
     resume: "Les ambassades et consulats du Mali à l'étranger, et les pays que couvre chacun.",
     sourceCourte: "SGG, décret n°2012-070",

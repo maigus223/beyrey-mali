@@ -135,7 +135,7 @@
 
 
   P = {
-    id: "cp", nom: "Codes postaux", court: "Code postal",
+    id: "cp", domaine: "territoire", menu: "Codes postaux", nom: "Codes postaux", court: "Code postal",
     bandeau: "répartition selon l'ancien découpage administratif (avant 2023).",
     resume: "Le code postal de chaque village, fraction et quartier, commune par commune (ancien découpage).",
     sourceCourte: "D'après codepostalmonde.com",

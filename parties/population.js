@@ -137,7 +137,7 @@
 
 
   P = {
-    id: "p", nom: "Population", court: "Population",
+    id: "p", domaine: "territoire", menu: "Population", nom: "Population", court: "Population",
     bandeau: "estimations pour l'année " + A + ", INSTAT, Répertoire des localités (RGPH5), publié en " + D.publication + ".",
     resume: "La population de chaque village, fraction et quartier : hommes, femmes, total, urbain ou rural (année " + A + ").",
     sourceCourte: "INSTAT, RGPH5, publié en " + D.publication,

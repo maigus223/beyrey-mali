@@ -2,7 +2,9 @@
 
 *Beyrey* veut dire « connaissance, savoir » en songhay, langue nationale du Mali.
 
-Site navigable (PWA, utilisable sans connexion) qui rassemble des données publiques sur le Mali, chacune avec sa source. Ce n'est pas un site de l'État. Il compte pour l'instant seize parties :
+Site navigable (PWA, utilisable sans connexion) qui rassemble des données publiques sur le Mali, chacune avec sa source. Ce n'est pas un site de l'État. Il compte pour l'instant dix-sept parties, rangées en cinq domaines sur l'accueil et dans le menu (Territoire et population, Santé et secours, État et institutions, Éducation, Économie et société). Chaque partie donne son domaine dans son propre fichier (`domaine: "..."`) : une nouvelle partie se range toute seule.
+
+Les parties :
 
 | Partie | Contenu | Source |
 |---|---|---|
@@ -22,6 +24,7 @@ Site navigable (PWA, utilisable sans connexion) qui rassemble des données publi
 | **Médias** | les radios, télévisions et distributeurs autorisés, et les autorisations de juillet 2025 | Haute Autorité de la Communication (HAC) : répertoires des médias (relevés le 26 décembre 2026) et décision n°2025-0102/P-HAC du 3 juillet 2025 |
 | **Dirigeants** | les Chefs d'État, Premiers ministres et présidents de l'Assemblée nationale (puis du CNT) depuis 1960 | pages officielles de la Présidence, de la Primature et de l'Assemblée nationale, Journal officiel ; cinq dates venant de la presse, signalées |
 | **ONG, associations et fondations** | les organisations publiées par six sources, une fiche par organisation, chaque information avec sa source ; une rubrique pour les organismes publics et internationaux | PADEV-MALI, FONGIM, MaliAtlas, base pS-Eau, Journal officiel (récépissés), Nations unies au Mali |
+| **Sites officiels de l'État** | les sites web de la Présidence, de la Primature, des institutions, des 27 ministères et du ministre délégué, et des autorités indépendantes, avec sous chacun les services qui en dépendent ; chaque adresse ouverte le jour du relevé (vérifié, non vérifié ou site non trouvé) | décret n°2026-0062/PT-RM du 12 février 2026 (modifié le 4 mai 2026), décret n°2026-0469/PM-RM du 4 août 2026, Constitution du 22 juillet 2023 (art. 36), sites officiels ; relevé le 29 décembre 2026 |
 
 Sur la fiche d'une localité, les informations des autres parties s'affichent seulement quand le lien est sûr. Une seule recherche cherche dans toutes les parties.
 
@@ -33,7 +36,7 @@ Pour l'ouvrir sur un ordinateur : double-cliquer sur `index.html`.
 |---|---|
 | `index.html`, `style.css` | la page et son apparence |
 | `parties/noyau.js` | ce qui est commun : accueil, recherche, sources, téléchargements |
-| `parties/decoupage.js`, `parties/population.js`, `parties/codes-postaux.js`, `parties/urgences.js`, `parties/jours-feries.js`, `parties/sante.js`, `parties/pharmacies.js`, `parties/banques.js`, `parties/ecoles.js`, `parties/langues.js`, `parties/tribunaux.js`, `parties/enseignement-superieur.js`, `parties/ambassades.js`, `parties/medias.js`, `parties/dirigeants.js`, `parties/ong-associations-fondations.js` | les pages de chaque partie |
+| `parties/decoupage.js`, `parties/population.js`, `parties/codes-postaux.js`, `parties/urgences.js`, `parties/jours-feries.js`, `parties/sante.js`, `parties/pharmacies.js`, `parties/banques.js`, `parties/ecoles.js`, `parties/langues.js`, `parties/tribunaux.js`, `parties/enseignement-superieur.js`, `parties/ambassades.js`, `parties/medias.js`, `parties/dirigeants.js`, `parties/ong-associations-fondations.js`, `parties/sites-officiels.js` | les pages de chaque partie |
 | `data/` | les données de chaque partie (JSON, CSV) et les liens sûrs entre parties (`liens.json`) |
 | `docs/` | les PDF d'où viennent les données : lois de 2023, Journaux officiels (fêtes légales, langues nationales, Constitution), répertoire des localités RGPH5, annuaire de la BCEAO, documents de santé et décret n°2011-580 sur le ressort des juridictions, Journal officiel n°08 de 2012 (postes diplomatiques et consulaires), décision de la HAC de 2025 (médias) |
 
