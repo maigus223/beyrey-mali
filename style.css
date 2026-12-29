@@ -573,3 +573,21 @@ p.so-constat, p.so-ratt { font-size: 0.9rem; }
   .menu-ouvert .menu-groupe a.menu-domaine { grid-column: 1 / -1; border-bottom: 0; padding-bottom: 0.1rem; }
   .menu-ouvert .menu-parties a.menu-domaine::after { content: ""; }
 }
+
+/* ===== Couleurs des domaines (blanc dessus : territoire 10,1 - santé 8,2 - État 11,1 - éducation 8,6 - société 10,7) ===== */
+:root { --dom-territoire: #174A39; --dom-sante: #9B1C1C; --dom-etat: #1F3A6E; --dom-education: #6B4400; --dom-societe: #5E2A5C;
+  --dom-territoire-pale: #E4EFE9; --dom-sante-pale: #F8E1E1; --dom-etat-pale: #E2E8F4; --dom-education-pale: #F3E8D6; --dom-societe-pale: #F1E3F0; }
+body.domaine-territoire { --sec: var(--dom-territoire); --sec-pale: var(--dom-territoire-pale); }
+body.domaine-sante { --sec: var(--dom-sante); --sec-pale: var(--dom-sante-pale); }
+body.domaine-etat { --sec: var(--dom-etat); --sec-pale: var(--dom-etat-pale); }
+body.domaine-education { --sec: var(--dom-education); --sec-pale: var(--dom-education-pale); }
+body.domaine-societe { --sec: var(--dom-societe); --sec-pale: var(--dom-societe-pale); }
+.cadre-domaine { border: 0; border-radius: 10px; color: var(--blanc); background: var(--terre); }
+.cadre-domaine.dom-territoire, .menu-parties a.menu-domaine.dom-territoire { background: var(--dom-territoire); }
+.cadre-domaine.dom-sante, .menu-parties a.menu-domaine.dom-sante { background: var(--dom-sante); }
+.cadre-domaine.dom-etat, .menu-parties a.menu-domaine.dom-etat { background: var(--dom-etat); }
+.cadre-domaine.dom-education, .menu-parties a.menu-domaine.dom-education { background: var(--dom-education); }
+.cadre-domaine.dom-societe, .menu-parties a.menu-domaine.dom-societe { background: var(--dom-societe); }
+.menu-parties a.menu-domaine { padding: 0.05rem 0.45rem; border: 1px solid rgba(255,255,255,0.7); border-radius: 4px; }
+.menu-parties a.menu-domaine::after { content: ""; }
+@media (max-width: 40rem) { .menu-ouvert .menu-groupe a.menu-domaine { justify-self: start; margin: 0.25rem 0 0.1rem; padding: 0.15rem 0.5rem; border: 1px solid rgba(255,255,255,0.7); } }

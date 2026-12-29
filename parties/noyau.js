@@ -126,7 +126,7 @@
       '<p class="aide">Choisissez un domaine, puis une partie.</p><ul class="grille domaines">';
     domainesUtiles().forEach(function (d) {
       var l = Site.partiesDu(d);
-      h += '<li><a class="cadre-domaine" href="#/domaine/' + d.id + '"><span class="nom-domaine">' + d.nom + '</span>' +
+      h += '<li><a class="cadre-domaine dom-' + d.id + '" href="#/domaine/' + d.id + '"><span class="nom-domaine">' + d.nom + '</span>' +
         '<span class="liste-domaine">' + l.map(function (p) { return p.menu || p.nom; }).join(" - ") + '</span>' +
         '<span class="compte-domaine">' + Site.pluriel(l.length, "partie", "parties") + '</span></a></li>';
     });
@@ -139,13 +139,17 @@
     var l = Site.partiesDu(d), h = Site.ariane(null, [[d.nom]]) + '<h1>' + d.nom + '</h1><p class="aide">' + Site.pluriel(l.length, "partie", "parties") + '.</p><ul class="grille parties">';
     l.forEach(function (p) { h += cadrePartie(p); });
     Site.montrer(null, h + '</ul>', d.nom);
+    // La page prend la couleur de son domaine (bandeau du haut, liens, bande sous le menu)
+    document.body.className = "domaine-" + d.id;
+    var b = document.getElementById("bandeau-partie");
+    b.innerHTML = '<b>' + d.nom + '</b> - ' + l.map(function (p) { return p.menu || p.nom; }).join(", "); b.hidden = false;
   }
   // Menu du haut (et menu à trois traits) : les parties rangées sous leur domaine
   function menu() {
     var n = document.getElementById("menu-parties");
     if (!n) return;
     n.innerHTML = domainesUtiles().map(function (d) {
-      return '<div class="menu-groupe"><a class="menu-domaine" href="#/domaine/' + d.id + '">' + d.nom + '</a>' +
+      return '<div class="menu-groupe"><a class="menu-domaine dom-' + d.id + '" href="#/domaine/' + d.id + '">' + d.nom + '</a>' +
         Site.partiesDu(d).map(function (p) { return '<a href="#/' + p.id + '/">' + (p.menu || p.nom) + '</a>'; }).join("") + '</div>';
     }).join("");
   }
